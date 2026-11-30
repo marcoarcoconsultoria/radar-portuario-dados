@@ -1,6 +1,6 @@
 {
  "atualizado_em": "2026-11-30",
- "total": 85,
+ "total": 86,
  "rows": [
   {
    "id": "OC-2401",
@@ -1701,6 +1701,26 @@
    "fonte": "Portal de Doduro",
    "url": "https://portaldedoduro.com/2026/11/27/denarc-intercepta-cargas-de-drogas-em-transportadora-e-embarcacao-no-porto-de-manaus/",
    "ambito": "Fora do porto"
+  },
+  {
+   "id": "OC-2659",
+   "ano": 2026,
+   "data": "2026-11-28",
+   "local": "Balsa Amarela, zona sul de Manaus",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Manaus (AM)",
+   "x": 354.8,
+   "y": 215.5,
+   "lat": -3.12,
+   "lon": -60.05,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Após denúncia, inteligência da 1ª e da 24ª Cicom interceptou na chegada a Manaus passageira de embarcação vinda de Coari com cerca de 10 kg de drogas. Mulher de 24 anos presa e levada ao 1º DIP.",
+   "kg": 10,
+   "local_aproximado": false,
+   "fonte": "Rádio Rio Mar",
+   "url": "https://radioriomarfm.com.br/mulher-e-presa-com-10-kg-de-drogas-em-embarcacao-que-saiu-de-coari-para-manaus",
+   "ambito": "Porto ou terminal"
   }
  ]
 }

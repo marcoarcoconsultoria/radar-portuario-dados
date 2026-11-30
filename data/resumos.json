@@ -23,13 +23,22 @@
    "inicio": "2026-11-23",
    "fim": "2026-11-29",
    "publicado_em": "2026-11-29",
-   "titulo": "Denarc intercepta 67 kg de drogas no Porto de Manaus e em transportadora, e PF avança na Operação Conexão Oculta em Santos",
+   "titulo": "Manaus concentra apreensões no porto e em transportadora, e PF avança na Operação Conexão Oculta em Santos",
    "destaques": [
-    "Denarc e Receita Federal apreendem cerca de 67 kg de drogas em Manaus em dois dias: 35,8 kg de skunk em embarcação no Roadway do Porto, com dois presos, e 31 kg em transportadora.",
+    "Manaus soma cerca de 77 kg de drogas apreendidas na semana: 35,8 kg de skunk em embarcação no Roadway do Porto, 31 kg em transportadora e 10 kg com passageira de barco vindo de Coari, presa na Balsa Amarela.",
     "Operação Conexão Oculta avança: PF aponta líder do esquema de cocaína pelo Porto de Santos, preso em Portugal, e identifica R$ 15,5 milhões em transações atípicas de sindicalista portuário.",
     "Receita Federal retém 58 toneladas de roupas e tênis com suspeita de falsificação no Porto Seco de Resende (RJ), avaliados em R$ 18 milhões."
    ],
    "noticias": [
+    {
+     "data": "2026-11-28",
+     "titulo": "Mulher é presa com cerca de 10 kg de drogas ao chegar a Manaus em embarcação vinda de Coari, na região da Balsa Amarela",
+     "local": "Manaus (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Rádio Rio Mar",
+     "url": "https://radioriomarfm.com.br/mulher-e-presa-com-10-kg-de-drogas-em-embarcacao-que-saiu-de-coari-para-manaus",
+     "ocorrencia_id": "OC-2659"
+    },
     {
      "data": "2026-11-26",
      "titulo": "Denarc prende dois homens com 35,8 kg de skunk em embarcação no Roadway do Porto de Manaus",
@@ -77,8 +86,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 2,
-    "kg": 66.8
+    "ocorrencias": 3,
+    "kg": 76.8
    }
   },
   {
