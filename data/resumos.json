@@ -1,6 +1,22 @@
 {
- "atualizado_em": "2026-11-29",
+ "atualizado_em": "2026-11-30",
  "resumos": [
+  {
+   "edicao": 9,
+   "id": "2026-11-30",
+   "inicio": "2026-11-30",
+   "fim": "2026-12-06",
+   "publicado_em": "2026-11-30",
+   "titulo": "Semana de 30 de novembro a 6 de dezembro de 2026",
+   "destaques": [
+    "Sem ocorrências noticiadas até agora nesta semana."
+   ],
+   "noticias": [],
+   "numeros": {
+    "ocorrencias": 0,
+    "kg": 0
+   }
+  },
   {
    "edicao": 8,
    "id": "2026-11-23",
