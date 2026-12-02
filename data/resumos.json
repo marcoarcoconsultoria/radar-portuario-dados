@@ -1,19 +1,28 @@
 {
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "resumos": [
   {
    "edicao": 9,
    "id": "2026-11-30",
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
-   "publicado_em": "2026-12-01",
-   "titulo": "Fiscalização fluvial no Marajó e decisão do TRF-3 sobre tráfico pelo Porto de Santos abrem a semana",
+   "publicado_em": "2026-12-02",
+   "titulo": "Cocaína diluída em cosméticos no Porto de Paranaguá e fiscalização fluvial no Marajó marcam a semana",
    "destaques": [
-    "Sem novas apreensões em portos ou embarcações noticiadas até agora nesta semana.",
+    "Em Paranaguá (PR), a Receita Federal achou cocaína diluída em duas cargas de cosméticos com destino a Durban, na África do Sul; ninguém foi preso e a PF investiga.",
     "No Marajó (PA), a Base Fluvial Antônio Lemos prendeu um homem com arma e 50 munições em fiscalização de voadeiras no rio Tajapuru.",
     "TRF-3 manteve a absolvição de 15 réus e a condenação de 12 em processo sobre envio de cocaína em contêineres pelo Porto de Santos."
    ],
    "noticias": [
+    {
+     "data": "2026-12-01",
+     "titulo": "Receita Federal encontra cocaína diluída em duas cargas de cosméticos com destino a Durban em terminal de contêineres de Paranaguá",
+     "local": "Paranaguá (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Folha do Litoral",
+     "url": "https://folhadolitoral.com.br/editorias/receita-federal-encontra-cocaina-diluida-em-cargas-de-cosmeticos-em-terminal-portuario-de-paranagua/",
+     "ocorrencia_id": "OC-2662"
+    },
     {
      "data": "2026-11-30",
      "titulo": "Base Fluvial Antônio Lemos prende homem com arma calibre .22 e 50 munições durante fiscalização de voadeiras no rio Tajapuru, no Marajó",
@@ -34,7 +43,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 0,
+    "ocorrencias": 1,
     "kg": 0
    }
   },

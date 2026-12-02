@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-01",
- "total": 88,
+ "atualizado_em": "2026-12-02",
+ "total": 90,
  "rows": [
   {
    "id": "OC-2401",
@@ -540,6 +540,26 @@
    "local_aproximado": false,
    "fonte": "Segurança Portuária em Foco",
    "url": "https://www.segurancaportuariaemfoco.com.br/2025/12/receita-federal-apreende-104-kg-de.html",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2516",
+   "ano": 2025,
+   "data": "2025-12-12",
+   "local": "Porto de Itajaí",
+   "uf": "SC",
+   "regiao": "Sul",
+   "polo": "Itajaí / Navegantes",
+   "x": 632.9,
+   "y": 825.5,
+   "lat": -26.9,
+   "lon": -48.65,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Receita Federal achou mais de 53 kg de cocaína no condensador de contêiner refrigerado com proteína animal, com destino a Luanda, Angola. Droga entregue à PF.",
+   "kg": 53,
+   "local_aproximado": false,
+   "fonte": "Diarinho",
+   "url": "https://diarinho.net/materia/667529/Receita-Federal-encontra-cocaina-em-conteiner",
    "ambito": "Porto ou terminal"
   },
   {
@@ -1761,6 +1781,26 @@
    "fonte": "A Voz do Xingu",
    "url": "https://avozdoxingu.com.br/equipes-da-base-fluvial-antonio-lemos-apreendem-32-quilos-de-drogas-e-prendem-um-homem-em-breves-no-marajo/",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2662",
+   "ano": 2026,
+   "data": "2026-12-01",
+   "local": "Terminal de contêineres, Paranaguá",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Porto de Paranaguá",
+   "x": 637.6,
+   "y": 789.7,
+   "lat": -25.5,
+   "lon": -48.51,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Alfândega da Receita Federal achou cocaína diluída em duas cargas de cosméticos (contêiner plástico com 1.000 kg de condicionador e 186 frascos de 1 litro) com destino a Durban, África do Sul. Ninguém foi preso; material entregue à PF.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Folha do Litoral",
+   "url": "https://folhadolitoral.com.br/editorias/receita-federal-encontra-cocaina-diluida-em-cargas-de-cosmeticos-em-terminal-portuario-de-paranagua/",
+   "ambito": "Porto ou terminal"
   }
  ]
 }
