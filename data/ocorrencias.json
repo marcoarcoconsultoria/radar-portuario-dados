@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-02",
- "total": 90,
+ "atualizado_em": "2026-12-03",
+ "total": 93,
  "rows": [
   {
    "id": "OC-2401",
@@ -1801,6 +1801,66 @@
    "fonte": "Folha do Litoral",
    "url": "https://folhadolitoral.com.br/editorias/receita-federal-encontra-cocaina-diluida-em-cargas-de-cosmeticos-em-terminal-portuario-de-paranagua/",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2663",
+   "ano": 2026,
+   "data": "2026-12-01",
+   "local": "Porto de Paranaguá",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Porto de Paranaguá",
+   "x": 637.6,
+   "y": 789.7,
+   "lat": -25.5,
+   "lon": -48.51,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PF prendeu em flagrante caminhoneiro que tentava introduzir no porto cerca de 46 kg de cocaína em 40 tabletes, escondidos em duas malas no caminhão. Preso levado à Cadeia Pública de Paranaguá.",
+   "kg": 46,
+   "local_aproximado": false,
+   "fonte": "Polícia Federal",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/policia-federal-prende-caminhoneiro-por-trafico-internacional-de-drogas-no-porto-de-paranagua",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2664",
+   "ano": 2026,
+   "data": "2026-12-01",
+   "local": "Rio Solimões, zona rural de Tefé",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Médio Solimões · Tefé",
+   "x": 235.2,
+   "y": 222.4,
+   "lat": -3.35,
+   "lon": -64.71,
+   "categoria": "Pirataria fluvial",
+   "resumo": "Criminosos armados atiraram contra barco pesqueiro que levava pirarucu de manejo, renderam a tripulação e levaram parte da carga. PM resgatou dois tripulantes e recuperou a embarcação; um pescador fugiu para a mata e segue desaparecido.",
+   "kg": null,
+   "local_aproximado": true,
+   "fonte": "Rios de Notícias",
+   "url": "https://www.riosdenoticias.com.br/piratas-armados-atacam-barco-pesqueiro-em-tefe-pescador-desaparece-apos-fugir-para-a-mata/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2665",
+   "ano": 2026,
+   "data": "2026-05-13",
+   "local": "Base Integrada Fluvial Candiru, Rio Amazonas, Óbidos",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Óbidos (PA)",
+   "x": 471.1,
+   "y": 183.9,
+   "lat": -1.9,
+   "lon": -55.52,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Com a cadela Ísis, agentes acharam quase 80 kg de oxi em quatro pacotes dentro de cilindros metálicos soldados, em embarcação de Manaus para Santarém. Dois homens presos em flagrante.",
+   "kg": 80,
+   "local_aproximado": false,
+   "fonte": "Agência Pará",
+   "url": "https://agenciapara.com.br/noticia/77169/base-candiru-apreende-quase-80-quilos-de-oxi-em-embarcacao-com-destino-a-santarem",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }

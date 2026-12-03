@@ -1,19 +1,38 @@
 {
- "atualizado_em": "2026-12-02",
+ "atualizado_em": "2026-12-03",
  "resumos": [
   {
    "edicao": 9,
    "id": "2026-11-30",
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
-   "publicado_em": "2026-12-02",
-   "titulo": "Cocaína diluída em cosméticos no Porto de Paranaguá e fiscalização fluvial no Marajó marcam a semana",
+   "publicado_em": "2026-12-03",
+   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá e ataque de piratas no Solimões marcam a semana",
    "destaques": [
-    "Em Paranaguá (PR), a Receita Federal achou cocaína diluída em duas cargas de cosméticos com destino a Durban, na África do Sul; ninguém foi preso e a PF investiga.",
+    "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
+    "Em Tefé (AM), piratas armados atacaram barco pesqueiro com pirarucu no rio Solimões; a PM resgatou dois tripulantes e um pescador segue desaparecido.",
     "No Marajó (PA), a Base Fluvial Antônio Lemos prendeu um homem com arma e 50 munições em fiscalização de voadeiras no rio Tajapuru.",
     "TRF-3 manteve a absolvição de 15 réus e a condenação de 12 em processo sobre envio de cocaína em contêineres pelo Porto de Santos."
    ],
    "noticias": [
+    {
+     "data": "2026-12-01",
+     "titulo": "PF prende caminhoneiro com cerca de 46 kg de cocaína em malas ao tentar entrar no Porto de Paranaguá",
+     "local": "Paranaguá (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Polícia Federal",
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/policia-federal-prende-caminhoneiro-por-trafico-internacional-de-drogas-no-porto-de-paranagua",
+     "ocorrencia_id": "OC-2663"
+    },
+    {
+     "data": "2026-12-01",
+     "titulo": "Piratas atiram contra barco pesqueiro com pirarucu no rio Solimões, em Tefé; um pescador segue desaparecido",
+     "local": "Tefé (AM)",
+     "categoria": "Pirataria fluvial",
+     "fonte": "Rios de Notícias",
+     "url": "https://www.riosdenoticias.com.br/piratas-armados-atacam-barco-pesqueiro-em-tefe-pescador-desaparece-apos-fugir-para-a-mata/",
+     "ocorrencia_id": "OC-2664"
+    },
     {
      "data": "2026-12-01",
      "titulo": "Receita Federal encontra cocaína diluída em duas cargas de cosméticos com destino a Durban em terminal de contêineres de Paranaguá",
@@ -43,8 +62,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 1,
-    "kg": 0
+    "ocorrencias": 3,
+    "kg": 46
    }
   },
   {
