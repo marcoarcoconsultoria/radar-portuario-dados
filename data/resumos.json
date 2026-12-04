@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-03",
+ "atualizado_em": "2026-12-04",
  "resumos": [
   {
    "edicao": 9,
    "id": "2026-11-30",
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
-   "publicado_em": "2026-12-03",
-   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá e ataque de piratas no Solimões marcam a semana",
+   "publicado_em": "2026-12-04",
+   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá, piratas no Solimões e droga em bebedouro de barco no Baixo Amazonas marcam a semana",
    "destaques": [
     "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
     "Em Tefé (AM), piratas armados atacaram barco pesqueiro com pirarucu no rio Solimões; a PM resgatou dois tripulantes e um pescador segue desaparecido.",
-    "No Marajó (PA), a Base Fluvial Antônio Lemos prendeu um homem com arma e 50 munições em fiscalização de voadeiras no rio Tajapuru.",
+    "No Baixo Amazonas (PA), o Grupamento Fluvial achou cerca de 2,25 kg de cocaína e maconha em bebedouro de embarcação que seguia de Manaus para Monte Alegre; no rio Guamá, em Belém, navio com mais de 2 milhões de litros de diesel sem nota fiscal foi interceptado.",
     "TRF-3 manteve a absolvição de 15 réus e a condenação de 12 em processo sobre envio de cocaína em contêineres pelo Porto de Santos."
    ],
    "noticias": [
+    {
+     "data": "2026-12-02",
+     "titulo": "Grupamento Fluvial acha cerca de 2,25 kg de cocaína e maconha escondidos em bebedouro no setor de encomendas de embarcação no Baixo Amazonas",
+     "local": "Óbidos (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/policia-apreende-drogas-em-embarcacao-no-baixo-amazonas/",
+     "ocorrencia_id": "OC-2666"
+    },
+    {
+     "data": "2026-11-26",
+     "titulo": "Sefa e Segup interceptam no rio Guamá navio com mais de 2 milhões de litros de diesel marítimo sem documentação fiscal regular",
+     "local": "Rio Guamá, Belém (PA)",
+     "categoria": "Operação policial",
+     "fonte": "Portal da Navegação",
+     "url": "https://portaldanavegacao.com/2026/12/03/navio-com-mais-de-2-milhoes-de-litros-de-diesel-irregular-e-interceptado-no-para/",
+     "ocorrencia_id": null
+    },
     {
      "data": "2026-12-01",
      "titulo": "PF prende caminhoneiro com cerca de 46 kg de cocaína em malas ao tentar entrar no Porto de Paranaguá",
@@ -62,8 +80,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 3,
-    "kg": 46
+    "ocorrencias": 4,
+    "kg": 48.25
    }
   },
   {
