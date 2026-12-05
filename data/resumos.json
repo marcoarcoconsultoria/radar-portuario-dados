@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-04",
+ "atualizado_em": "2026-12-05",
  "resumos": [
   {
    "edicao": 9,
    "id": "2026-11-30",
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
-   "publicado_em": "2026-12-04",
-   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá, piratas no Solimões e droga em bebedouro de barco no Baixo Amazonas marcam a semana",
+   "publicado_em": "2026-12-05",
+   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá, piratas no Solimões e quase 50 kg de drogas em carros embarcados no Baixo Amazonas marcam a semana",
    "destaques": [
     "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
-    "Em Tefé (AM), piratas armados atacaram barco pesqueiro com pirarucu no rio Solimões; a PM resgatou dois tripulantes e um pescador segue desaparecido.",
-    "No Baixo Amazonas (PA), o Grupamento Fluvial achou cerca de 2,25 kg de cocaína e maconha em bebedouro de embarcação que seguia de Manaus para Monte Alegre; no rio Guamá, em Belém, navio com mais de 2 milhões de litros de diesel sem nota fiscal foi interceptado.",
+    "Na Base Candiru, em Óbidos (PA), cerca de 49 kg de drogas foram achados na lataria de dois carros transportados em embarcação de Manaus para Belém; dias antes, a mesma base achou droga em bebedouro de outro barco.",
+    "Piratas atacaram barco pesqueiro no rio Solimões, em Tefé (AM), e no rio Paraná, em Itaquiraí (MS), criminosos atiraram em três pessoas e roubaram barco carregado de droga.",
     "TRF-3 manteve a absolvição de 15 réus e a condenação de 12 em processo sobre envio de cocaína em contêineres pelo Porto de Santos."
    ],
    "noticias": [
+    {
+     "data": "2026-12-04",
+     "titulo": "Base Candiru acha cerca de 49 kg de drogas escondidas na lataria de dois carros em embarcação que seguia de Manaus para Belém",
+     "local": "Óbidos (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "O Impacto",
+     "url": "https://oimpacto.com.br/2026/12/equipes-da-base-candiru-apreendem-drogas-em-embarcacao-que-seguia-de-manaus-para-belem/",
+     "ocorrencia_id": "OC-2669"
+    },
+    {
+     "data": "2026-12-01",
+     "titulo": "Barco com fardos de droga é roubado a tiros no rio Paraná, em Itaquiraí; polícia prende dois suspeitos e recupera embarcação com drogas e armas",
+     "local": "Itaquiraí (MS)",
+     "categoria": "Pirataria fluvial",
+     "fonte": "Correio do Estado",
+     "url": "https://correiodoestado.com.br/cidades/2026/12/04/policia-encontra-barco-drogas-e-armas-roubados-em-guerra-do-trafico.html",
+     "ocorrencia_id": "OC-2670"
+    },
     {
      "data": "2026-12-02",
      "titulo": "Grupamento Fluvial acha cerca de 2,25 kg de cocaína e maconha escondidos em bebedouro no setor de encomendas de embarcação no Baixo Amazonas",
@@ -80,8 +98,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 4,
-    "kg": 48.25
+    "ocorrencias": 6,
+    "kg": 97.25
    }
   },
   {

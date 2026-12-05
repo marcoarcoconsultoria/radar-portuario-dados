@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-04",
- "total": 96,
+ "atualizado_em": "2026-12-05",
+ "total": 99,
  "rows": [
   {
    "id": "OC-2401",
@@ -1921,6 +1921,66 @@
    "fonte": "Agência Pará",
    "url": "https://agenciapara.com.br/noticia/77256/base-candiru-apreende-mais-de-11-quilos-de-drogas-escondidas-em-embarcacao-no-rio-amazonas",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2669",
+   "ano": 2026,
+   "data": "2026-12-04",
+   "local": "Base Integrada Fluvial Candiru, Rio Amazonas, Óbidos",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Óbidos (PA)",
+   "x": 471.1,
+   "y": 183.9,
+   "lat": -1.9,
+   "lon": -55.52,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Cerca de 49 kg de drogas (46,6 kg de substância análoga ao skunk e 2,4 kg de material semelhante a pasta base de cocaína) em 57 tabletes escondidos na lataria de dois carros transportados em embarcação que seguia de Manaus para Belém. Achado com cão de faro.",
+   "kg": 49,
+   "local_aproximado": false,
+   "fonte": "O Impacto",
+   "url": "https://oimpacto.com.br/2026/12/equipes-da-base-candiru-apreendem-drogas-em-embarcacao-que-seguia-de-manaus-para-belem/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2670",
+   "ano": 2026,
+   "data": "2026-12-01",
+   "local": "Rio Paraná, perto da Prainha da Amizade, Itaquiraí",
+   "uf": "MS",
+   "regiao": "Centro-Oeste",
+   "polo": "Rio Paraná · Itaquiraí (MS)",
+   "x": 510.4,
+   "y": 739.0,
+   "lat": -23.62,
+   "lon": -53.99,
+   "categoria": "Pirataria fluvial",
+   "resumo": "Dois homens atiraram em três pessoas e roubaram barco carregado de fardos de droga no rio Paraná; dois feridos e um desaparecido. Presos no Paraná, os suspeitos levaram a polícia ao barco, com ao menos 16 pacotes de droga e duas armas, achado em 4/12.",
+   "kg": null,
+   "local_aproximado": true,
+   "fonte": "Correio do Estado",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/04/policia-encontra-barco-drogas-e-armas-roubados-em-guerra-do-trafico.html",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2671",
+   "ano": 2026,
+   "data": "2026-06-19",
+   "local": "Terminal hidroviário de Macapá",
+   "uf": "AP",
+   "regiao": "Norte",
+   "polo": "Macapá / Santana (AP)",
+   "x": 585.5,
+   "y": 136.1,
+   "lat": -0.03,
+   "lon": -51.07,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PM interceptou cerca de 6 kg de cocaína trazidos de Belém em barco que atracou no terminal amapaense; suspeito desembarcou com bolsa de viagem. Dois presos em flagrante.",
+   "kg": 6,
+   "local_aproximado": true,
+   "fonte": "O Liberal",
+   "url": "https://www.oliberal.com/policia/pm-apreende-no-amapa-6-kg-de-cocaina-em-barco-que-partiu-de-belem-1.1135925",
+   "ambito": "Porto ou terminal"
   }
  ]
 }
