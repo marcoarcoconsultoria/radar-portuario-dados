@@ -1,20 +1,47 @@
 {
- "atualizado_em": "2026-12-05",
+ "atualizado_em": "2026-12-06",
  "resumos": [
   {
    "edicao": 9,
    "id": "2026-11-30",
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
-   "publicado_em": "2026-12-05",
+   "publicado_em": "2026-12-06",
    "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá, piratas no Solimões e quase 50 kg de drogas em carros embarcados no Baixo Amazonas marcam a semana",
    "destaques": [
     "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
     "Na Base Candiru, em Óbidos (PA), cerca de 49 kg de drogas foram achados na lataria de dois carros transportados em embarcação de Manaus para Belém; dias antes, a mesma base achou droga em bebedouro de outro barco.",
     "Piratas atacaram barco pesqueiro no rio Solimões, em Tefé (AM), e no rio Paraná, em Itaquiraí (MS), criminosos atiraram em três pessoas e roubaram barco carregado de droga.",
-    "TRF-3 manteve a absolvição de 15 réus e a condenação de 12 em processo sobre envio de cocaína em contêineres pelo Porto de Santos."
+    "No Porto de Santana (AP), passageiro vindo de Santarém foi preso com cerca de 6 kg de drogas; em Itacoatiara (AM), preso suspeito de furtar cargas de embarcações atracadas no rio Amazonas."
    ],
    "noticias": [
+    {
+     "data": "2026-12-05",
+     "titulo": "Denarc prende passageiro com cerca de 6 kg de maconha e crack ao desembarcar no Porto de Santana de barco vindo de Santarém",
+     "local": "Santana (AP)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Diário do Amapá",
+     "url": "https://www.diariodoamapa.com.br/cadernos/policia/inteligencia-da-denarc-intercepta-carga-com-6kg-de-drogas-no-porto-de-santana/",
+     "ocorrencia_id": "OC-2672"
+    },
+    {
+     "data": "2026-12-01",
+     "titulo": "Polícia prende homem suspeito de furtar cargas de embarcações atracadas no rio Amazonas, em Itacoatiara; cimento, milho, motor e barco recuperados",
+     "local": "Itacoatiara (AM)",
+     "categoria": "Roubo de carga",
+     "fonte": "Segundo a Segundo",
+     "url": "https://segundoasegundo.com.br/2026/12/homem-e-preso-suspeito-de-furtar-2/",
+     "ocorrencia_id": "OC-2673"
+    },
+    {
+     "data": "2026-12-02",
+     "titulo": "Roubos de carga caem 63,6% na região de Santos entre janeiro e outubro, menor patamar da série histórica",
+     "local": "Região de Santos (SP)",
+     "categoria": "Roubo de carga",
+     "fonte": "Informa Noroeste",
+     "url": "https://informanoroeste.com.br/roubos-de-carga-registram-queda-de-636-na-regiao-de-santos/",
+     "ocorrencia_id": null
+    },
     {
      "data": "2026-12-04",
      "titulo": "Base Candiru acha cerca de 49 kg de drogas escondidas na lataria de dois carros em embarcação que seguia de Manaus para Belém",
@@ -98,8 +125,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 6,
-    "kg": 97.25
+    "ocorrencias": 8,
+    "kg": 103.25
    }
   },
   {

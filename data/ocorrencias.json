@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-05",
- "total": 99,
+ "atualizado_em": "2026-12-06",
+ "total": 101,
  "rows": [
   {
    "id": "OC-2401",
@@ -1981,6 +1981,46 @@
    "fonte": "O Liberal",
    "url": "https://www.oliberal.com/policia/pm-apreende-no-amapa-6-kg-de-cocaina-em-barco-que-partiu-de-belem-1.1135925",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2672",
+   "ano": 2026,
+   "data": "2026-12-05",
+   "local": "Porto de Santana",
+   "uf": "AP",
+   "regiao": "Norte",
+   "polo": "Macapá / Santana (AP)",
+   "x": 585.5,
+   "y": 136.1,
+   "lat": -0.03,
+   "lon": -51.07,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Denarc prendeu passageiro de 31 anos com cerca de 6 kg de drogas (4 kg de maconha e 2 kg de crack) na bagagem, ao desembarcar de barco vindo de Santarém (PA).",
+   "kg": 6,
+   "local_aproximado": false,
+   "fonte": "Diário do Amapá",
+   "url": "https://www.diariodoamapa.com.br/cadernos/policia/inteligencia-da-denarc-intercepta-carga-com-6kg-de-drogas-no-porto-de-santana/",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2673",
+   "ano": 2026,
+   "data": "2026-12-01",
+   "local": "Rio Amazonas, bairro Jauary I, Itacoatiara",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Itacoatiara (AM)",
+   "x": 396.2,
+   "y": 215.8,
+   "lat": -3.14,
+   "lon": -58.44,
+   "categoria": "Roubo de carga",
+   "resumo": "Homem de 42 anos preso em flagrante descarregando seis sacos de cimento de empresa de logística furtados de embarcações atracadas. Polícia recuperou 20 sacos de milho, motor e barco usados nos furtos, que ocorriam havia mais de um ano.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Segundo a Segundo",
+   "url": "https://segundoasegundo.com.br/2026/12/homem-e-preso-suspeito-de-furtar-2/",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }
