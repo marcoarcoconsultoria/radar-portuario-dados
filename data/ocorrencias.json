@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-07",
- "total": 101,
+ "atualizado_em": "2026-12-08",
+ "total": 102,
  "rows": [
   {
    "id": "OC-2401",
@@ -241,6 +241,26 @@
    "fonte": "Segurança Portuária em Foco",
    "url": "https://www.segurancaportuariaemfoco.com.br/2024/12/receita-federal-apreende-1-tonelada-de.html",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2413",
+   "ano": 2024,
+   "data": "2024-04-13",
+   "local": "Rio Tocantins, Furo do Capim, Abaetetuba",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Abaetetuba (PA)",
+   "x": 641.8,
+   "y": 179.4,
+   "lat": -1.72,
+   "lon": -48.88,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Operação Guardião do Norte achou cerca de 3,2 toneladas de drogas (2.896 kg de skunk e 306 kg de oxi) em embarcação geleira que transportava peixe. Quatro presos em flagrante.",
+   "kg": 3202,
+   "local_aproximado": false,
+   "fonte": "DOL",
+   "url": "https://dol.com.br/noticias/para/871691/operacao-fez-a-maior-apreensao-de-drogas-da-historia-do-para",
+   "ambito": "Embarcação ou hidrovia"
   },
   {
    "id": "OC-2501",
