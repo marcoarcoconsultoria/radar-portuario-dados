@@ -1,20 +1,40 @@
 {
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "resumos": [
   {
    "edicao": 10,
    "id": "2026-12-07",
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
-   "publicado_em": "2026-12-08",
-   "titulo": "Semana de 7 a 13 de dezembro",
+   "publicado_em": "2026-12-09",
+   "titulo": "Pasta base de cocaína em encomendas no porto de Fonte Boa e casal preso no Porto de Coari abrem a semana no Solimões",
    "destaques": [
-    "Sem ocorrências noticiadas até agora nesta semana."
+    "No porto hidroviário de Fonte Boa (AM), a Rocam achou cerca de 27,5 kg de pasta base de cocaína escondidos em rolos despachados como encomenda em embarcação atracada, com destino a Fonte Boa e Tefé.",
+    "No Porto de Coari (AM), a Polícia Civil prendeu casal que chegou em rabeta com caixa lacrada contendo dois tabletes de pasta base de cocaína."
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "data": "2026-12-08",
+     "titulo": "Rocam acha cerca de 27,5 kg de pasta base de cocaína em rolos despachados como encomenda em embarcação atracada no porto de Fonte Boa",
+     "local": "Fonte Boa (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal Você",
+     "url": "https://portalvoce.com/video-rocam-apreende-275-kg-de-drogas-escondidos-em-fonte-boa/",
+     "ocorrencia_id": "OC-2677"
+    },
+    {
+     "data": "2026-12-08",
+     "titulo": "Casal é preso no Porto de Coari após homem tentar esconder caixa com tabletes de pasta base de cocaína atrás de pilar",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Segundo a Segundo",
+     "url": "https://segundoasegundo.com.br/2026/12/casal-e-preso-apos-tentar-esconder/",
+     "ocorrencia_id": "OC-2676"
+    }
+   ],
    "numeros": {
-    "ocorrencias": 0,
-    "kg": 0
+    "ocorrencias": 2,
+    "kg": 27.5
    }
   },
   {
@@ -23,14 +43,32 @@
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
    "publicado_em": "2026-12-06",
-   "titulo": "Cocaína em malas e em cosméticos no Porto de Paranaguá, piratas no Solimões e quase 50 kg de drogas em carros embarcados no Baixo Amazonas marcam a semana",
+   "titulo": "Cerca de 756 kg de maconha trazidos de barco pelo rio Paraná em Foz do Iguaçu, cocaína em malas e cosméticos no Porto de Paranaguá e piratas no Solimões marcam a semana",
    "destaques": [
+    "Em Foz do Iguaçu (PR), PF e PM apreenderam cerca de 756 kg de maconha em três ações no sábado e no domingo, com cargas descarregadas por embarcações vindas do Paraguai na margem brasileira do rio Paraná; dois homens foram presos.",
     "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
-    "Na Base Candiru, em Óbidos (PA), cerca de 49 kg de drogas foram achados na lataria de dois carros transportados em embarcação de Manaus para Belém; dias antes, a mesma base achou droga em bebedouro de outro barco.",
-    "Piratas atacaram barco pesqueiro no rio Solimões, em Tefé (AM), e no rio Paraná, em Itaquiraí (MS), criminosos atiraram em três pessoas e roubaram barco carregado de droga.",
-    "No Porto de Santana (AP), passageiro vindo de Santarém foi preso com cerca de 6 kg de drogas; em Itacoatiara (AM), preso suspeito de furtar cargas de embarcações atracadas no rio Amazonas."
+    "Na Base Candiru, em Óbidos (PA), cerca de 49 kg de drogas foram achados na lataria de dois carros transportados em embarcação de Manaus para Belém.",
+    "Piratas atacaram barco pesqueiro no rio Solimões, em Tefé (AM), e no rio Paraná, em Itaquiraí (MS), criminosos atiraram em três pessoas e roubaram barco carregado de droga."
    ],
    "noticias": [
+    {
+     "data": "2026-12-06",
+     "titulo": "PF e PM apreendem 506,2 kg de maconha descarregados de barcos vindos do Paraguai na Rampa Pública Monsenhor, no rio Paraná, e prendem dois homens",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/07/apreensao-de-maconha-em-foz-do-iguacu-pr-soma-7562-quilos-apos-tres-acoes-da-pf-e-da-policia-militar/",
+     "ocorrencia_id": "OC-2675"
+    },
+    {
+     "data": "2026-12-05",
+     "titulo": "Patrulha fluvial flagra embarcação descarregando droga na margem do rio Paraná perto do Marco das Três Fronteiras; 250 kg de maconha apreendidos",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/07/apreensao-de-maconha-em-foz-do-iguacu-pr-soma-7562-quilos-apos-tres-acoes-da-pf-e-da-policia-militar/",
+     "ocorrencia_id": "OC-2674"
+    },
     {
      "data": "2026-12-02",
      "titulo": "Reportagem mostra piratas dos rios atacando ribeirinhos e negociando com facções na rota da cocaína no Solimões, na região de Coari",
@@ -150,8 +188,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 8,
-    "kg": 103.25
+    "ocorrencias": 10,
+    "kg": 859.45
    }
   },
   {
