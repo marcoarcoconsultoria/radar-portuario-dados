@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-09",
- "total": 106,
+ "atualizado_em": "2026-12-10",
+ "total": 108,
  "rows": [
   {
    "id": "OC-2401",
@@ -2120,6 +2120,46 @@
    "local_aproximado": false,
    "fonte": "Portal Você",
    "url": "https://portalvoce.com/video-rocam-apreende-275-kg-de-drogas-escondidos-em-fonte-boa/",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2678",
+   "ano": 2026,
+   "data": "2026-12-09",
+   "local": "Paranaguá",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Porto de Paranaguá",
+   "x": 637.6,
+   "y": 789.7,
+   "lat": -25.5,
+   "lon": -48.51,
+   "categoria": "Operação policial",
+   "resumo": "PF deflagrou a Operação Reciclagem e cumpriu 11 mandados de busca e 9 de prisão preventiva contra grupo suspeito de enviar cocaína à Espanha (Barcelona e Las Palmas) escondida em contêineres refrigerados pelo Porto de Paranaguá. A investigação partiu de cerca de 100 kg de cocaína apreendidos em reefers. Nove presos.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Agora Litoral",
+   "url": "https://agoralitoral.com.br/2026/12/09/pf-prende-9-suspeitos-e-cumpre-11-mandados-contra-trafico-internacional-de-cocaina-no-porto-de-paranagua/",
+   "ambito": "Fora do porto"
+  },
+  {
+   "id": "OC-2679",
+   "ano": 2026,
+   "data": "2026-12-08",
+   "local": "Porto do Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "polo": "Porto do Rio de Janeiro",
+   "x": 766.2,
+   "y": 729.7,
+   "lat": -22.89,
+   "lon": -43.19,
+   "categoria": "Operação policial",
+   "resumo": "Receita Federal apreendeu três contêineres vindos da China com cerca de 285 mil frascos de perfumes falsificados da marca Lattafa, cerca de 81 toneladas, avaliados em R$ 40 milhões. Representante da marca confirmou a falsificação.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Super Rádio Tupi",
+   "url": "https://www.tupi.fm/rio/receita-apreende-perfumes-falsificados-porto-do-rio/",
    "ambito": "Porto ou terminal"
   }
  ]

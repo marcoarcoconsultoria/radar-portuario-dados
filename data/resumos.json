@@ -1,18 +1,38 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "resumos": [
   {
    "edicao": 10,
    "id": "2026-12-07",
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
-   "publicado_em": "2026-12-09",
-   "titulo": "Pasta base de cocaína em encomendas no porto de Fonte Boa e casal preso no Porto de Coari abrem a semana no Solimões",
+   "publicado_em": "2026-12-10",
+   "titulo": "Operação da PF contra cocaína em contêineres no Porto de Paranaguá, perfumes falsos no Porto do Rio e pasta base em embarcações no Solimões marcam a semana",
    "destaques": [
-    "No porto hidroviário de Fonte Boa (AM), a Rocam achou cerca de 27,5 kg de pasta base de cocaína escondidos em rolos despachados como encomenda em embarcação atracada, com destino a Fonte Boa e Tefé.",
+    "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; a investigação partiu de cerca de 100 kg apreendidos em reefers.",
+    "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões.",
+    "No porto hidroviário de Fonte Boa (AM), a Rocam achou cerca de 27,5 kg de pasta base de cocaína em rolos despachados como encomenda em embarcação atracada.",
     "No Porto de Coari (AM), a Polícia Civil prendeu casal que chegou em rabeta com caixa lacrada contendo dois tabletes de pasta base de cocaína."
    ],
    "noticias": [
+    {
+     "data": "2026-12-09",
+     "titulo": "PF deflagra Operação Reciclagem e prende nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados pelo Porto de Paranaguá",
+     "local": "Paranaguá (PR)",
+     "categoria": "Operação policial",
+     "fonte": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/09/pf-prende-9-suspeitos-e-cumpre-11-mandados-contra-trafico-internacional-de-cocaina-no-porto-de-paranagua/",
+     "ocorrencia_id": "OC-2678"
+    },
+    {
+     "data": "2026-12-08",
+     "titulo": "Receita Federal apreende cerca de 285 mil perfumes falsificados, avaliados em R$ 40 milhões, em três contêineres vindos da China no Porto do Rio",
+     "local": "Rio de Janeiro (RJ)",
+     "categoria": "Operação policial",
+     "fonte": "Super Rádio Tupi",
+     "url": "https://www.tupi.fm/rio/receita-apreende-perfumes-falsificados-porto-do-rio/",
+     "ocorrencia_id": "OC-2679"
+    },
     {
      "data": "2026-12-08",
      "titulo": "Rocam acha cerca de 27,5 kg de pasta base de cocaína em rolos despachados como encomenda em embarcação atracada no porto de Fonte Boa",
@@ -33,7 +53,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 2,
+    "ocorrencias": 4,
     "kg": 27.5
    }
   },
