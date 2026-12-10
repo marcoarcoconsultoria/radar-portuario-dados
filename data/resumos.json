@@ -7,14 +7,23 @@
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
    "publicado_em": "2026-12-10",
-   "titulo": "Operação da PF contra cocaína em contêineres no Porto de Paranaguá, perfumes falsos no Porto do Rio e pasta base em embarcações no Solimões marcam a semana",
+   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, perfumes falsos no Porto do Rio e pasta base em embarcações no Solimões marcam a semana",
    "destaques": [
     "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; a investigação partiu de cerca de 100 kg apreendidos em reefers.",
+    "No Amazonas, a FICCO/AM deflagrou a Operação Uneiuxi em Manaus e Novo Airão contra o transporte internacional de drogas pelo Rio Negro, desdobramento da apreensão de cerca de 1,3 tonelada em embarcação camuflada no rio Uneiuxi em 2025.",
     "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões.",
-    "No porto hidroviário de Fonte Boa (AM), a Rocam achou cerca de 27,5 kg de pasta base de cocaína em rolos despachados como encomenda em embarcação atracada.",
-    "No Porto de Coari (AM), a Polícia Civil prendeu casal que chegou em rabeta com caixa lacrada contendo dois tabletes de pasta base de cocaína."
+    "No Solimões, a Rocam achou cerca de 27,5 kg de pasta base de cocaína em encomendas no porto de Fonte Boa (AM) e a Polícia Civil prendeu casal com pasta base no Porto de Coari (AM)."
    ],
    "noticias": [
+    {
+     "data": "2026-12-10",
+     "titulo": "FICCO/AM deflagra Operação Uneiuxi em Manaus e Novo Airão contra transporte internacional de drogas pelo Rio Negro, desdobramento de apreensão de 1,3 tonelada em embarcação camuflada",
+     "local": "Manaus e Novo Airão (AM)",
+     "categoria": "Operação policial",
+     "fonte": "Polícia Federal",
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-o-trafico-internacional-de-drogas-no-amazonas",
+     "ocorrencia_id": "OC-2680"
+    },
     {
      "data": "2026-12-09",
      "titulo": "PF deflagra Operação Reciclagem e prende nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados pelo Porto de Paranaguá",
@@ -53,7 +62,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 4,
+    "ocorrencias": 5,
     "kg": 27.5
    }
   },

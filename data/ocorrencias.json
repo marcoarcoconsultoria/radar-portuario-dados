@@ -1,6 +1,6 @@
 {
  "atualizado_em": "2026-12-10",
- "total": 108,
+ "total": 109,
  "rows": [
   {
    "id": "OC-2401",
@@ -2161,6 +2161,26 @@
    "fonte": "Super Rádio Tupi",
    "url": "https://www.tupi.fm/rio/receita-apreende-perfumes-falsificados-porto-do-rio/",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2680",
+   "ano": 2026,
+   "data": "2026-12-10",
+   "local": "Manaus e Novo Airão",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Manaus (AM)",
+   "x": 354.8,
+   "y": 215.5,
+   "lat": -3.12,
+   "lon": -60.05,
+   "categoria": "Operação policial",
+   "resumo": "FICCO/AM, com apoio do BOPE/PMAM, deflagrou a Operação Uneiuxi e cumpriu 2 mandados de prisão preventiva e 2 de busca contra suspeitos do transporte internacional de drogas pela região do Rio Negro. A investigação partiu da apreensão, em setembro de 2025, de cerca de 1,3 tonelada de skunk e haxixe e 10 kg de cocaína em embarcação camuflada no rio Uneiuxi, em Santa Isabel do Rio Negro.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Polícia Federal",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-o-trafico-internacional-de-drogas-no-amazonas",
+   "ambito": "Fora do porto"
   }
  ]
 }
