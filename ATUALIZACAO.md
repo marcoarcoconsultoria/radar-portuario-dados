@@ -4,7 +4,8 @@
 - Só entram casos de 2024 em diante, verificados na própria página da notícia.
 - Campos: `id`, `ano`, `data` (AAAA-MM-DD, data do fato), `local`, `uf`, `regiao`, `polo`, `x`, `y`, `lat`, `lon`, `categoria`, `resumo`, `kg`, `local_aproximado`, `fonte`, `url`, `ambito`.
 - `id` novo continua a sequência do ano (`OC-26NN`). Nunca renumerar ids antigos.
-- `categoria`: Apreensão de drogas, Pirataria fluvial, Roubo de carga, Invasão de terminal, Desvio de conduta, Operação policial.
+- `categoria`: Apreensão de drogas, Pirataria fluvial, Roubo de carga, Invasão de terminal, Desvio de conduta, Operação policial, Contrabando e descaminho.
+- `Contrabando e descaminho`: retenção ou apreensão pela Receita Federal (ou fisco estadual) de mercadoria falsificada, irregular ou sem documentação fiscal em porto, terminal, porto seco ou embarcação (perfumes, roupas, cigarros eletrônicos, brinquedos, combustível etc.). Droga continua em Apreensão de drogas; ação da PF ou da polícia contra grupos criminosos continua em Operação policial.
 - `ambito`: Porto ou terminal (dentro da instalação, no cais ou no fundeio), Embarcação ou hidrovia (em navegação, em bases fluviais ou em comunidades ribeirinhas), Fora do porto (galpão, imóvel, rodovia ou transportadora ligados à rota portuária). Na dúvida, conferir o local exato na fonte oficial.
 - `regiao`: Norte, Nordeste, Centro-Oeste, Sudeste, Sul.
 - Um registro por fato. Operação que desdobra um fato anterior entra como registro novo.
