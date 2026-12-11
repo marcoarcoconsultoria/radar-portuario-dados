@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-10",
- "total": 109,
+ "atualizado_em": "2026-12-11",
+ "total": 111,
  "rows": [
   {
    "id": "OC-2401",
@@ -2181,6 +2181,46 @@
    "fonte": "Polícia Federal",
    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-o-trafico-internacional-de-drogas-no-amazonas",
    "ambito": "Fora do porto"
+  },
+  {
+   "id": "OC-2681",
+   "ano": 2026,
+   "data": "2026-12-04",
+   "local": "Rampa Monsenhor, rio Paraná, Foz do Iguaçu",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Rio Paraná · Foz do Iguaçu (PR)",
+   "x": 496.5,
+   "y": 788.4,
+   "lat": -25.55,
+   "lon": -54.59,
+   "categoria": "Apreensão de drogas",
+   "resumo": "De madrugada, PF e PM flagraram embarcação vinda do Paraguai cujos ocupantes descarregaram volumes na margem brasileira e voltaram. Foram achados quatro volumes de maconha prensada, 101,9 kg no total. Ninguém foi preso.",
+   "kg": 101.9,
+   "local_aproximado": false,
+   "fonte": "CATVE",
+   "url": "https://catve.com/noticia/9/489570/pf-e-pm-apreendem-mais-de-100-kg-de-maconha-as-margens-do-rio-parana",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2682",
+   "ano": 2026,
+   "data": "2026-12-09",
+   "local": "Perto da Ilha do Trocaris, rio Solimões, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Pirataria fluvial",
+   "resumo": "Homens encapuzados armados de fuzis e espingardas, em cerca de cinco voadeiras, renderam barco pesqueiro que saiu do rio Panuã (Maraã) rumo a Manacapuru, ameaçaram e agrediram tripulantes em busca de drogas, jogaram a carga de pirarucu no rio e levaram celulares, baterias e antena de internet. Havia duas mulheres e quatro crianças a bordo. Ninguém foi preso.",
+   "kg": null,
+   "local_aproximado": true,
+   "fonte": "Portal de Doduro",
+   "url": "https://portaldedoduro.com/2026/12/10/piratas-atacam-barco-pesqueiro-torturam-trabalhadores-e-jogam-peixes-no-rio-no-amazonas/",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }

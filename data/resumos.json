@@ -1,20 +1,29 @@
 {
- "atualizado_em": "2026-12-10",
+ "atualizado_em": "2026-12-11",
  "resumos": [
   {
    "edicao": 10,
    "id": "2026-12-07",
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
-   "publicado_em": "2026-12-10",
-   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, perfumes falsos no Porto do Rio e pasta base em embarcações no Solimões marcam a semana",
+   "publicado_em": "2026-12-11",
+   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, perfumes falsos no Porto do Rio e drogas e piratas no Solimões marcam a semana",
    "destaques": [
     "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; a investigação partiu de cerca de 100 kg apreendidos em reefers.",
     "No Amazonas, a FICCO/AM deflagrou a Operação Uneiuxi em Manaus e Novo Airão contra o transporte internacional de drogas pelo Rio Negro, desdobramento da apreensão de cerca de 1,3 tonelada em embarcação camuflada no rio Uneiuxi em 2025.",
     "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões.",
-    "No Solimões, a Rocam achou cerca de 27,5 kg de pasta base de cocaína em encomendas no porto de Fonte Boa (AM) e a Polícia Civil prendeu casal com pasta base no Porto de Coari (AM)."
+    "No Solimões, a Rocam achou cerca de 27,5 kg de pasta base em encomendas no porto de Fonte Boa (AM), a Polícia Civil prendeu casal com pasta base no Porto de Coari (AM) e piratas armados renderam barco pesqueiro perto da Ilha do Trocaris, em Coari."
    ],
    "noticias": [
+    {
+     "data": "2026-12-09",
+     "titulo": "Piratas armados rendem barco pesqueiro perto da Ilha do Trocaris, em Coari, agridem tripulantes e jogam carga de pirarucu no rio",
+     "local": "Coari (AM)",
+     "categoria": "Pirataria fluvial",
+     "fonte": "Portal de Doduro",
+     "url": "https://portaldedoduro.com/2026/12/10/piratas-atacam-barco-pesqueiro-torturam-trabalhadores-e-jogam-peixes-no-rio-no-amazonas/",
+     "ocorrencia_id": "OC-2682"
+    },
     {
      "data": "2026-12-10",
      "titulo": "FICCO/AM deflagra Operação Uneiuxi em Manaus e Novo Airão contra transporte internacional de drogas pelo Rio Negro, desdobramento de apreensão de 1,3 tonelada em embarcação camuflada",
@@ -62,7 +71,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 5,
+    "ocorrencias": 6,
     "kg": 27.5
    }
   },
@@ -72,9 +81,9 @@
    "inicio": "2026-11-30",
    "fim": "2026-12-06",
    "publicado_em": "2026-12-06",
-   "titulo": "Cerca de 756 kg de maconha trazidos de barco pelo rio Paraná em Foz do Iguaçu, cocaína em malas e cosméticos no Porto de Paranaguá e piratas no Solimões marcam a semana",
+   "titulo": "Cerca de 858 kg de maconha trazidos de barco pelo rio Paraná em Foz do Iguaçu, cocaína em malas e cosméticos no Porto de Paranaguá e piratas no Solimões marcam a semana",
    "destaques": [
-    "Em Foz do Iguaçu (PR), PF e PM apreenderam cerca de 756 kg de maconha em três ações no sábado e no domingo, com cargas descarregadas por embarcações vindas do Paraguai na margem brasileira do rio Paraná; dois homens foram presos.",
+    "Em Foz do Iguaçu (PR), PF e PM apreenderam cerca de 858 kg de maconha em quatro ações entre sexta e domingo, com cargas descarregadas por embarcações vindas do Paraguai na margem brasileira do rio Paraná; dois homens foram presos.",
     "Porto de Paranaguá (PR) tem dois casos no mesmo dia: a PF prendeu caminhoneiro com cerca de 46 kg de cocaína em malas e a Receita achou cocaína diluída em cargas de cosméticos com destino a Durban.",
     "Na Base Candiru, em Óbidos (PA), cerca de 49 kg de drogas foram achados na lataria de dois carros transportados em embarcação de Manaus para Belém.",
     "Piratas atacaram barco pesqueiro no rio Solimões, em Tefé (AM), e no rio Paraná, em Itaquiraí (MS), criminosos atiraram em três pessoas e roubaram barco carregado de droga."
@@ -97,6 +106,15 @@
      "fonte": "Mix Vale",
      "url": "https://www.mixvale.com.br/2026/12/07/apreensao-de-maconha-em-foz-do-iguacu-pr-soma-7562-quilos-apos-tres-acoes-da-pf-e-da-policia-militar/",
      "ocorrencia_id": "OC-2674"
+    },
+    {
+     "data": "2026-12-04",
+     "titulo": "PF e PM apreendem 101,9 kg de maconha descarregados de barco vindo do Paraguai na Rampa Monsenhor, no rio Paraná",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "CATVE",
+     "url": "https://catve.com/noticia/9/489570/pf-e-pm-apreendem-mais-de-100-kg-de-maconha-as-margens-do-rio-parana",
+     "ocorrencia_id": "OC-2681"
     },
     {
      "data": "2026-12-02",
@@ -217,8 +235,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 10,
-    "kg": 859.45
+    "ocorrencias": 11,
+    "kg": 961.35
    }
   },
   {
