@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-11",
- "total": 111,
+ "atualizado_em": "2026-12-12",
+ "total": 114,
  "rows": [
   {
    "id": "OC-2401",
@@ -2221,6 +2221,66 @@
    "fonte": "Portal de Doduro",
    "url": "https://portaldedoduro.com/2026/12/10/piratas-atacam-barco-pesqueiro-torturam-trabalhadores-e-jogam-peixes-no-rio-no-amazonas/",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2683",
+   "ano": 2026,
+   "data": "2026-12-10",
+   "local": "Rio Solimões, perto da Comunidade Santa Marta, Tefé",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Médio Solimões · Tefé",
+   "x": 235.2,
+   "y": 222.4,
+   "lat": -3.35,
+   "lon": -64.71,
+   "categoria": "Pirataria fluvial",
+   "resumo": "Quatro homens armados em lancha abordaram a balsa Fernanda Cabral, carregada de botijões de gás com destino a Manaus, fizeram seis tripulantes reféns e os agrediram em busca de drogas. Levaram o tripulante Manoel Araújo da Costa, de 48 anos, que segundo a família foi baleado e jogado no rio e está desaparecido. Também levaram celular e rede e jogaram um gerador no rio. A mesma balsa já havia sido atacada na noite de 6/12, perto de Fonte Boa. Ninguém foi preso.",
+   "kg": null,
+   "local_aproximado": true,
+   "fonte": "Amazonas Atual",
+   "url": "https://amazonasatual.com.br/tripulante-desaparece-em-ataque-de-piratas-a-balsa-no-interior-do-am/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2684",
+   "ano": 2026,
+   "data": "2026-12-11",
+   "local": "Base Fluvial Arpão 2, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em fiscalização de ferryboat que seguia de Japurá para Manaus, equipes da Base Arpão 2, com apoio do cão farejador Sheriff, acharam seis tabletes de skunk, cerca de 4,3 kg, escondidos em gerador de energia despachado no setor de encomendas. Câmeras mostraram dois homens despachando o equipamento em 7/12; um deles informou CPF inválido. Ninguém foi preso. Apreensão divulgada pela SSP-AM em 11/12.",
+   "kg": 4.3,
+   "local_aproximado": false,
+   "fonte": "Portal de Doduro",
+   "url": "https://portaldedoduro.com/2026/12/11/cao-farejador-ajuda-a-apreender-43-kg-de-skunk-escondidos-em-gerador-de-ferryboat-em-coari/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2685",
+   "ano": 2026,
+   "data": "2026-12-10",
+   "local": "Porto da Ceasa, zona sul de Manaus",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Manaus (AM)",
+   "x": 354.8,
+   "y": 215.5,
+   "lat": -3.12,
+   "lon": -60.05,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PRF abordou caminhonete com passageiros que seguia para Porto Velho (RO) e achou ao menos dez tabletes de skunk em mala vermelha. A dona da bagagem, de 29 anos, foi presa em flagrante por tráfico.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Correio Central",
+   "url": "https://correiocentral.com.br/noticia/rondoniense-e-presa-no-porto-da-ceasa-em-manaus-com-supermaconha-a-caminho-de-porto-velho",
+   "ambito": "Porto ou terminal"
   }
  ]
 }
