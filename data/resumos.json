@@ -1,6 +1,22 @@
 {
- "atualizado_em": "2026-12-13",
+ "atualizado_em": "2026-12-14",
  "resumos": [
+  {
+   "edicao": 11,
+   "id": "2026-12-14",
+   "inicio": "2026-12-14",
+   "fim": "2026-12-20",
+   "publicado_em": "2026-12-14",
+   "titulo": "Semana de 14 a 20 de dezembro de 2026",
+   "destaques": [
+    "Sem ocorrências noticiadas até agora nesta semana."
+   ],
+   "noticias": [],
+   "numeros": {
+    "ocorrencias": 0,
+    "kg": 0
+   }
+  },
   {
    "edicao": 10,
    "id": "2026-12-07",
@@ -11,10 +27,37 @@
    "destaques": [
     "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; no Amazonas, a FICCO/AM deflagrou a Operação Uneiuxi contra o transporte internacional de drogas pelo Rio Negro.",
     "No Solimões, piratas armados atacaram duas embarcações em dois dias: um barco pesqueiro perto da Ilha do Trocaris, em Coari, e uma balsa com botijões de gás perto de Tefé, onde um tripulante foi levado e está desaparecido.",
-    "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões.",
+    "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões; em Santos, a Alfândega informou ter retido mais de 300 toneladas de mercadorias falsificadas no ano.",
     "No Amazonas, houve apreensões de drogas em encomendas e bagagens no porto de Fonte Boa (27,5 kg), no Porto de Coari, em ferryboat fiscalizado na Base Arpão 2 (4,3 kg) e no Porto da Ceasa, em Manaus."
    ],
    "noticias": [
+    {
+     "data": "2026-12-13",
+     "titulo": "Reportagem do O Povo detalha como consórcio entre a Máfia dos Bálcãs e o PCC despachava cocaína pelo mar a partir do Ceará; 21 réus foram condenados pela Justiça Federal",
+     "local": "Fortaleza (CE)",
+     "categoria": "Operação policial",
+     "fonte": "O Povo",
+     "url": "https://mais.opovo.com.br/reportagens-especiais/portos-drogas-trafico/2026/12/13/consorcio-com-o-pcc-chefe-da-mafia-dos-balcas-veio-ao-ceara-despachar-cocaina-pelo-mar.html",
+     "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-11",
+     "titulo": "Alfândega de Santos retém mais de 300 toneladas de mercadorias falsificadas no ano, avaliadas em R$ 376 milhões, entre camisas de futebol, cigarros eletrônicos e peças de fuzil",
+     "local": "Santos (SP)",
+     "categoria": "Contrabando e descaminho",
+     "fonte": "A Tribuna",
+     "url": "https://www.atribuna.com.br/noticias/portomar/alfandega-de-santos-retem-mais-de-300-toneladas-de-mercadorias-falsificadas-no-valor-de-r-376-milh-es-1.539869",
+     "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-07",
+     "titulo": "Gaeco investiga três policiais militares suspeitos de extorquir ouro de donos e trabalhadores de dragas no rio Madeira, em Porto Velho",
+     "local": "Porto Velho (RO)",
+     "categoria": "Desvio de conduta",
+     "fonte": "O Observador",
+     "url": "https://www.oobservador.com/2026/12/gaeco-investiga-tres-policiais.html",
+     "ocorrencia_id": "OC-2686"
+    },
     {
      "data": "2026-12-11",
      "titulo": "Base Arpão 2 acha cerca de 4,3 kg de skunk escondidos em gerador despachado em ferryboat que ia de Japurá para Manaus, em Coari",
@@ -98,7 +141,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 9,
+    "ocorrencias": 10,
     "kg": 31.8
    }
   },

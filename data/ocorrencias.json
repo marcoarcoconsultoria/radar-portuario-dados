@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-13",
- "total": 114,
+ "atualizado_em": "2026-12-14",
+ "total": 115,
  "rows": [
   {
    "id": "OC-2401",
@@ -2281,6 +2281,26 @@
    "fonte": "Correio Central",
    "url": "https://correiocentral.com.br/noticia/rondoniense-e-presa-no-porto-da-ceasa-em-manaus-com-supermaconha-a-caminho-de-porto-velho",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2686",
+   "ano": 2026,
+   "data": "2026-12-07",
+   "local": "Rio Madeira, perto do distrito de Jaci-Paraná, Porto Velho",
+   "uf": "RO",
+   "regiao": "Norte",
+   "polo": "Rio Madeira · Jaci-Paraná (RO)",
+   "x": 246.2,
+   "y": 375.5,
+   "lat": -9.25,
+   "lon": -64.4,
+   "categoria": "Desvio de conduta",
+   "resumo": "Gaeco do MPRO cumpriu mandados de busca contra três policiais militares suspeitos de exigir ouro (cerca de 5 g por embarcação) de donos e trabalhadores de dragas no rio Madeira. Operação Auri Sacra apura extorsão, associação criminosa e lavagem.",
+   "kg": null,
+   "local_aproximado": true,
+   "fonte": "O Observador",
+   "url": "https://www.oobservador.com/2026/12/gaeco-investiga-tres-policiais.html",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }
