@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-14",
- "total": 115,
+ "atualizado_em": "2026-12-15",
+ "total": 117,
  "rows": [
   {
    "id": "OC-2401",
@@ -2301,6 +2301,46 @@
    "fonte": "O Observador",
    "url": "https://www.oobservador.com/2026/12/gaeco-investiga-tres-policiais.html",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2687",
+   "ano": 2026,
+   "data": "2026-12-13",
+   "local": "Embarcação na rota Parintins (AM) a Santarém, Santarém",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Santarém (PA)",
+   "x": 491.9,
+   "y": 197.2,
+   "lat": -2.42,
+   "lon": -54.71,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Por volta das 23h de domingo, equipe da Base Integrada Fluvial Candiru, com informações da PM, abordou em Santarém navio que fazia a rota Parintins (AM) a Santarém e achou 19 tabletes em duas bolsas escondidas em um freezer: cerca de 18,15 kg de maconha e 2,25 kg de oxi, 20,4 kg no total. Um tripulante apontado como responsável pelo transporte foi preso e entregue à Polícia Civil.",
+   "kg": 20.4,
+   "local_aproximado": false,
+   "fonte": "O Liberal",
+   "url": "https://www.oliberal.com/policia/policia-apreende-20-kg-de-drogas-escondidos-em-freezer-de-navio-no-para-1.1204240",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2688",
+   "ano": 2026,
+   "data": "2026-12-14",
+   "local": "JBS Terminais, complexo portuário de Itajaí e Navegantes",
+   "uf": "SC",
+   "regiao": "Sul",
+   "polo": "Itajaí / Navegantes",
+   "x": 632.9,
+   "y": 825.5,
+   "lat": -26.9,
+   "lon": -48.65,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Receita Federal, por monitoramento e análise de risco, achou 28 pacotes com cerca de 31 kg de cocaína escondidos no sistema de refrigeração, sob o evaporador, de contêiner de frango congelado que seguiria em navio para Durban, na África do Sul. A droga foi entregue à Polícia Federal. Foi a quinta apreensão de drogas da Receita no complexo no ano.",
+   "kg": 31,
+   "local_aproximado": false,
+   "fonte": "Diarinho",
+   "url": "https://diarinho.net/materia/677823/Receita-federal-flagra-31-quilos-de-cocaina-em-conteiner-de-frango-congelado",
+   "ambito": "Porto ou terminal"
   }
  ]
 }

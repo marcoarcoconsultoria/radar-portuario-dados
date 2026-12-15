@@ -1,20 +1,40 @@
 {
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-14",
-   "titulo": "Semana de 14 a 20 de dezembro de 2026",
+   "publicado_em": "2026-12-15",
+   "titulo": "Cocaína em contêiner refrigerado no complexo de Itajaí e balanço da Alfândega de Santos abrem a semana",
    "destaques": [
-    "Sem ocorrências noticiadas até agora nesta semana."
+    "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína escondidos no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
+    "Em Santos (SP), balanço da Alfândega aponta queda de 64% na cocaína apreendida no exterior com origem atribuída ao porto e prevê recorde de R$ 446 milhões em mercadorias apreendidas em 2026."
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "data": "2026-12-14",
+     "titulo": "Receita Federal acha cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado com destino à África do Sul",
+     "local": "Itajaí (SC)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Diarinho",
+     "url": "https://diarinho.net/materia/677823/Receita-federal-flagra-31-quilos-de-cocaina-em-conteiner-de-frango-congelado",
+     "ocorrencia_id": "OC-2688"
+    },
+    {
+     "data": "2026-12-14",
+     "titulo": "Balanço da Alfândega de Santos aponta queda de 64% na cocaína apreendida no exterior com origem no porto e recorde de R$ 446 milhões em apreensões previsto para 2026",
+     "local": "Santos (SP)",
+     "categoria": "Contrabando e descaminho",
+     "fonte": "CBN Santos",
+     "url": "https://www.cbnsantos.com.br/noticias/noticias/alfandega-do-porto-de-santos-bate-recorde-de-apreensoes-e-reduz-em-64-cocaina-ligada-ao-porto-no-exterior.html",
+     "ocorrencia_id": null
+    }
+   ],
    "numeros": {
-    "ocorrencias": 0,
-    "kg": 0
+    "ocorrencias": 1,
+    "kg": 31
    }
   },
   {
@@ -23,14 +43,23 @@
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
    "publicado_em": "2026-12-13",
-   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, piratas no Solimões e drogas em embarcações no Amazonas marcam a semana",
+   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, piratas no Solimões e drogas em embarcações no Amazonas e no Pará marcam a semana",
    "destaques": [
     "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; no Amazonas, a FICCO/AM deflagrou a Operação Uneiuxi contra o transporte internacional de drogas pelo Rio Negro.",
     "No Solimões, piratas armados atacaram duas embarcações em dois dias: um barco pesqueiro perto da Ilha do Trocaris, em Coari, e uma balsa com botijões de gás perto de Tefé, onde um tripulante foi levado e está desaparecido.",
     "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões; em Santos, a Alfândega informou ter retido mais de 300 toneladas de mercadorias falsificadas no ano.",
-    "No Amazonas, houve apreensões de drogas em encomendas e bagagens no porto de Fonte Boa (27,5 kg), no Porto de Coari, em ferryboat fiscalizado na Base Arpão 2 (4,3 kg) e no Porto da Ceasa, em Manaus."
+    "Em embarcações do Amazonas e do Pará, houve apreensões de drogas em encomendas e bagagens no porto de Fonte Boa (27,5 kg), no Porto de Coari, em ferryboat fiscalizado na Base Arpão 2 (4,3 kg), no Porto da Ceasa, em Manaus, e em freezer de navio abordado em Santarém (20,4 kg)."
    ],
    "noticias": [
+    {
+     "data": "2026-12-13",
+     "titulo": "Base Candiru acha cerca de 20,4 kg de maconha e oxi em freezer de navio da rota Parintins a Santarém e prende tripulante",
+     "local": "Santarém (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/policia/policia-apreende-20-kg-de-drogas-escondidos-em-freezer-de-navio-no-para-1.1204240",
+     "ocorrencia_id": "OC-2687"
+    },
     {
      "data": "2026-12-13",
      "titulo": "Reportagem do O Povo detalha como consórcio entre a Máfia dos Bálcãs e o PCC despachava cocaína pelo mar a partir do Ceará; 21 réus foram condenados pela Justiça Federal",
@@ -141,8 +170,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 10,
-    "kg": 31.8
+    "ocorrencias": 11,
+    "kg": 52.2
    }
   },
   {
