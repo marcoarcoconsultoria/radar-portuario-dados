@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-15",
- "total": 117,
+ "atualizado_em": "2026-12-16",
+ "total": 118,
  "rows": [
   {
    "id": "OC-2401",
@@ -2341,6 +2341,26 @@
    "fonte": "Diarinho",
    "url": "https://diarinho.net/materia/677823/Receita-federal-flagra-31-quilos-de-cocaina-em-conteiner-de-frango-congelado",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2689",
+   "ano": 2026,
+   "data": "2026-12-14",
+   "local": "Base Fluvial Arpão 2, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em fiscalização de ferryboat que seguia de Tabatinga para Manaus, equipes da Base Arpão 2, com apoio do cão farejador Sheriff, acharam mais de 25 kg de drogas: 3,1 kg de maconha em fundo falso de mala e 18,6 kg de skunk e 3,3 kg de cocaína em caixas plásticas com compartimentos adaptados. Uma mulher de 69 anos e um homem de 32 anos foram presos. Prejuízo estimado ao tráfico de cerca de R$ 682 mil.",
+   "kg": 25,
+   "local_aproximado": false,
+   "fonte": "Portal de Doduro",
+   "url": "https://portaldedoduro.com/2026/12/15/cao-farejador-localiza-25-kg-de-drogas-escondidos-em-malas-e-caixas-de-ferryboat-no-amazonas/",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }

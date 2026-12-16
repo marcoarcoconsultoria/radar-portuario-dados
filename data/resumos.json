@@ -1,18 +1,47 @@
 {
- "atualizado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-15",
-   "titulo": "Cocaína em contêiner refrigerado no complexo de Itajaí e balanço da Alfândega de Santos abrem a semana",
+   "publicado_em": "2026-12-16",
+   "titulo": "Cocaína em contêiner refrigerado em Itajaí e 25 kg de drogas em ferryboat no Solimões marcam a semana",
    "destaques": [
     "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína escondidos no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
-    "Em Santos (SP), balanço da Alfândega aponta queda de 64% na cocaína apreendida no exterior com origem atribuída ao porto e prevê recorde de R$ 446 milhões em mercadorias apreendidas em 2026."
+    "Na Base Arpão 2, em Coari (AM), cão farejador ajudou a achar mais de 25 kg de maconha, skunk e cocaína em mala e caixas de passageiros de ferryboat que seguia de Tabatinga para Manaus; dois presos.",
+    "Em Santos (SP), balanço da Alfândega aponta queda de 64% na cocaína apreendida no exterior com origem atribuída ao porto e prevê recorde de R$ 446 milhões em mercadorias apreendidas em 2026.",
+    "No Porto de Manaus, guarnição da PM foi atacada por grupo na área da Balsa Amarela durante abordagem por suspeita de tráfico; um homem foi preso."
    ],
    "noticias": [
+    {
+     "data": "2026-12-15",
+     "titulo": "Homem é preso na área da Balsa Amarela, no Porto de Manaus, após grupo de mais de oito homens avançar contra guarnição da PM durante abordagem por suspeita de tráfico",
+     "local": "Manaus (AM)",
+     "categoria": "Operação policial",
+     "fonte": "Portal de Doduro",
+     "url": "https://portaldedoduro.com/2026/12/15/homem-e-preso-apos-agressa0-de-grupo-contra-policiais-no-porto-de-manaus/",
+     "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-14",
+     "titulo": "Cão farejador ajuda a achar mais de 25 kg de drogas em mala e caixas de ferryboat de Tabatinga para Manaus na Base Arpão 2; dois passageiros presos",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal de Doduro",
+     "url": "https://portaldedoduro.com/2026/12/15/cao-farejador-localiza-25-kg-de-drogas-escondidos-em-malas-e-caixas-de-ferryboat-no-amazonas/",
+     "ocorrencia_id": "OC-2689"
+    },
+    {
+     "data": "2026-12-14",
+     "titulo": "MPT investiga suspeita de retaliação e assédio moral na Guarda Portuária de Porto Velho",
+     "local": "Porto Velho (RO)",
+     "categoria": "Desvio de conduta",
+     "fonte": "Segurança Portuária em Foco",
+     "url": "https://www.segurancaportuariaemfoco.com.br/2026/12/mpt-investiga-suspeita-de-retaliacao-e.html",
+     "ocorrencia_id": null
+    },
     {
      "data": "2026-12-14",
      "titulo": "Receita Federal acha cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado com destino à África do Sul",
@@ -33,8 +62,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 1,
-    "kg": 31
+    "ocorrencias": 2,
+    "kg": 56
    }
   },
   {
