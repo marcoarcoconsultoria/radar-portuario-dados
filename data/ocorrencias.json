@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-16",
- "total": 118,
+ "atualizado_em": "2026-12-17",
+ "total": 119,
  "rows": [
   {
    "id": "OC-2401",
@@ -2360,6 +2360,26 @@
    "local_aproximado": false,
    "fonte": "Portal de Doduro",
    "url": "https://portaldedoduro.com/2026/12/15/cao-farejador-localiza-25-kg-de-drogas-escondidos-em-malas-e-caixas-de-ferryboat-no-amazonas/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2690",
+   "ano": 2026,
+   "data": "2026-12-13",
+   "local": "Margem brasileira do rio Paraná, perto do Marco das Três Fronteiras, Foz do Iguaçu",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Rio Paraná · Foz do Iguaçu (PR)",
+   "x": 496.5,
+   "y": 788.4,
+   "lat": -25.55,
+   "lon": -54.59,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PF e PM flagraram embarcação vinda do Paraguai que encostou na margem brasileira, descarregou volumes e voltou ao lado paraguaio. Em carro abandonado pelo motorista foram achados fardos com 240,7 kg de maconha prensada. Ninguém foi preso.",
+   "kg": 240.7,
+   "local_aproximado": false,
+   "fonte": "Polícia Federal",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-pm-apreendem-mais-de-240-kg-de-maconha-nas-proximidades-do-marco-das-tres-fronteiras",
    "ambito": "Embarcação ou hidrovia"
   }
  ]

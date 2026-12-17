@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-16",
+ "atualizado_em": "2026-12-17",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-16",
+   "publicado_em": "2026-12-17",
    "titulo": "Cocaína em contêiner refrigerado em Itajaí e 25 kg de drogas em ferryboat no Solimões marcam a semana",
    "destaques": [
     "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína escondidos no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
@@ -72,14 +72,23 @@
    "inicio": "2026-12-07",
    "fim": "2026-12-13",
    "publicado_em": "2026-12-13",
-   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, piratas no Solimões e drogas em embarcações no Amazonas e no Pará marcam a semana",
+   "titulo": "Operações contra o tráfico internacional em Paranaguá e no Rio Negro, 240 kg de maconha no rio Paraná e piratas no Solimões marcam a semana",
    "destaques": [
     "Em Paranaguá (PR), a PF deflagrou a Operação Reciclagem e prendeu nove suspeitos de enviar cocaína à Espanha em contêineres refrigerados; no Amazonas, a FICCO/AM deflagrou a Operação Uneiuxi contra o transporte internacional de drogas pelo Rio Negro.",
     "No Solimões, piratas armados atacaram duas embarcações em dois dias: um barco pesqueiro perto da Ilha do Trocaris, em Coari, e uma balsa com botijões de gás perto de Tefé, onde um tripulante foi levado e está desaparecido.",
     "No Porto do Rio de Janeiro, a Receita Federal apreendeu cerca de 285 mil perfumes falsificados em três contêineres vindos da China, avaliados em R$ 40 milhões; em Santos, a Alfândega informou ter retido mais de 300 toneladas de mercadorias falsificadas no ano.",
-    "Em embarcações do Amazonas e do Pará, houve apreensões de drogas em encomendas e bagagens no porto de Fonte Boa (27,5 kg), no Porto de Coari, em ferryboat fiscalizado na Base Arpão 2 (4,3 kg), no Porto da Ceasa, em Manaus, e em freezer de navio abordado em Santarém (20,4 kg)."
+    "Em Foz do Iguaçu (PR), PF e PM apreenderam 240,7 kg de maconha descarregados por embarcação vinda do Paraguai perto do Marco das Três Fronteiras; no Amazonas e no Pará, houve apreensões em embarcações em Fonte Boa (27,5 kg), Coari, Manaus e Santarém (20,4 kg)."
    ],
    "noticias": [
+    {
+     "data": "2026-12-13",
+     "titulo": "PF e PM apreendem 240,7 kg de maconha descarregados por embarcação vinda do Paraguai na margem do rio Paraná, perto do Marco das Três Fronteiras",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Polícia Federal",
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-pm-apreendem-mais-de-240-kg-de-maconha-nas-proximidades-do-marco-das-tres-fronteiras",
+     "ocorrencia_id": "OC-2690"
+    },
     {
      "data": "2026-12-13",
      "titulo": "Base Candiru acha cerca de 20,4 kg de maconha e oxi em freezer de navio da rota Parintins a Santarém e prende tripulante",
@@ -199,8 +208,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 11,
-    "kg": 52.2
+    "ocorrencias": 12,
+    "kg": 292.9
    }
   },
   {
