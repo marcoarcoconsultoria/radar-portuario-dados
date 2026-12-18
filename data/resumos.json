@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-17",
+ "atualizado_em": "2026-12-18",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-17",
-   "titulo": "Cocaína em contêiner refrigerado em Itajaí e 25 kg de drogas em ferryboat no Solimões marcam a semana",
+   "publicado_em": "2026-12-18",
+   "titulo": "267 kg de maconha na fronteira em Foz do Iguaçu e drogas em barcos no Solimões marcam a semana",
    "destaques": [
-    "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína escondidos no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
-    "Na Base Arpão 2, em Coari (AM), cão farejador ajudou a achar mais de 25 kg de maconha, skunk e cocaína em mala e caixas de passageiros de ferryboat que seguia de Tabatinga para Manaus; dois presos.",
-    "Em Santos (SP), balanço da Alfândega aponta queda de 64% na cocaína apreendida no exterior com origem atribuída ao porto e prevê recorde de R$ 446 milhões em mercadorias apreendidas em 2026.",
+    "Em Foz do Iguaçu (PR), PM e PF acharam 267 kg de maconha em carro abandonado depois que embarcação deixou a margem brasileira rumo ao Paraguai.",
+    "Na Base Arpão 2, em Coari (AM), duas fiscalizações de barcos somaram mais de 68 kg de drogas: 43,3 kg em polpas de abacaxi no barco Embaixador e mais de 25 kg em ferryboat vindo de Tabatinga; três presos.",
+    "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
     "No Porto de Manaus, guarnição da PM foi atacada por grupo na área da Balsa Amarela durante abordagem por suspeita de tráfico; um homem foi preso."
    ],
    "noticias": [
+    {
+     "data": "2026-12-17",
+     "titulo": "Cão farejador ajuda a achar mais de 43 kg de pasta base de cocaína e skunk em polpas de abacaxi no barco Embaixador, na Base Arpão 2; mulher presa",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Vanguarda do Norte",
+     "url": "https://vanguardadonorte.com.br/policia/base-arpao-2-forcas-de-seguranca-apreendem-mais-de-40-quilos-de-drogas-em-embarcacao-proximo-a-coari/",
+     "ocorrencia_id": "OC-2691"
+    },
+    {
+     "data": "2026-12-16",
+     "titulo": "PM apreende drogas em balsa às margens do Rio Juruá e prende suspeitos em Porto Walter",
+     "local": "Porto Walter (AC)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/17/pm-apreende-drogas-em-balsa-as-margens-do-rio-jurua-e-prende-tres-homens-em-porto-walter/",
+     "ocorrencia_id": "OC-2693"
+    },
     {
      "data": "2026-12-15",
      "titulo": "Homem é preso na área da Balsa Amarela, no Porto de Manaus, após grupo de mais de oito homens avançar contra guarnição da PM durante abordagem por suspeita de tráfico",
@@ -23,6 +41,15 @@
      "fonte": "Portal de Doduro",
      "url": "https://portaldedoduro.com/2026/12/15/homem-e-preso-apos-agressa0-de-grupo-contra-policiais-no-porto-de-manaus/",
      "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-14",
+     "titulo": "PM e PF apreendem 267 kg de maconha em carro abandonado após embarcação deixar a margem brasileira rumo ao Paraguai em Foz do Iguaçu",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Agora Litoral",
+     "url": "https://agoralitoral.com.br/2026/12/17/pmpr-e-pf-apreendem-267-quilos-de-maconha-em-foz-do-iguacu/",
+     "ocorrencia_id": "OC-2692"
     },
     {
      "data": "2026-12-14",
@@ -62,8 +89,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 2,
-    "kg": 56
+    "ocorrencias": 5,
+    "kg": 366.5
    }
   },
   {
