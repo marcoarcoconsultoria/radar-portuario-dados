@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-18",
- "total": 122,
+ "atualizado_em": "2026-12-19",
+ "total": 124,
  "rows": [
   {
    "id": "OC-2401",
@@ -2440,6 +2440,46 @@
    "local_aproximado": false,
    "fonte": "ac24horas",
    "url": "https://ac24horas.com/2026/12/17/pm-apreende-drogas-em-balsa-as-margens-do-rio-jurua-e-prende-tres-homens-em-porto-walter/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2694",
+   "ano": 2026,
+   "data": "2026-12-17",
+   "local": "Base Fluvial Arpão 2, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em operação integrada da PM do Amazonas na Base Arpão 2, cão farejador ajudou a achar no porão do ferryboat Leão de Judá, que seguia de Manaus para Jutaí, 100 tabletes de skunk em embalagens de ovos e 12 tabletes de pasta base de cocaína em sacos de carvão. Prejuízo estimado ao crime de R$ 1,8 milhão.",
+   "kg": 112,
+   "local_aproximado": false,
+   "fonte": "Portal Barelândia",
+   "url": "https://barelandia.com.br/policia/base-arpao-2-apreende-112-quilos-de-drogas-em-embarcacao-no-amazonas/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2695",
+   "ano": 2026,
+   "data": "2026-12-17",
+   "local": "Base Fluvial Arpão 2, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em fiscalização da embarcação Deus de Aliança V na Base Arpão 2, no rio Solimões, o cão farejador Sheriff indicou seis tabletes de skunk escondidos em saco de fibra com um cacho de bananas. Material levado ao 10º DIP de Coari.",
+   "kg": 6.6,
+   "local_aproximado": false,
+   "fonte": "Gazeta da Amazônia",
+   "url": "https://gazetadaamazonia.com.br/18/12/2026/base-arpao-2-apreende-skunk/",
    "ambito": "Embarcação ou hidrovia"
   }
  ]

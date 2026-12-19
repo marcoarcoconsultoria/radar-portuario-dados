@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-18",
-   "titulo": "267 kg de maconha na fronteira em Foz do Iguaçu e drogas em barcos no Solimões marcam a semana",
+   "publicado_em": "2026-12-19",
+   "titulo": "Mais de 160 kg de drogas em barcos na Base Arpão 2 e 267 kg de maconha na fronteira em Foz do Iguaçu marcam a semana",
    "destaques": [
+    "Na Base Arpão 2, em Coari (AM), três fiscalizações de barcos em 17 de dezembro somaram mais de 160 kg de drogas: cerca de 112 kg no ferryboat Leão de Judá, 43,3 kg em polpas de abacaxi no barco Embaixador e 6,6 kg em saco de bananas na embarcação Deus de Aliança V.",
     "Em Foz do Iguaçu (PR), PM e PF acharam 267 kg de maconha em carro abandonado depois que embarcação deixou a margem brasileira rumo ao Paraguai.",
-    "Na Base Arpão 2, em Coari (AM), duas fiscalizações de barcos somaram mais de 68 kg de drogas: 43,3 kg em polpas de abacaxi no barco Embaixador e mais de 25 kg em ferryboat vindo de Tabatinga; três presos.",
     "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
     "No Porto de Manaus, guarnição da PM foi atacada por grupo na área da Balsa Amarela durante abordagem por suspeita de tráfico; um homem foi preso."
    ],
    "noticias": [
+    {
+     "data": "2026-12-17",
+     "titulo": "Base Arpão 2 acha cerca de 112 kg de skunk e pasta base de cocaína no porão do ferryboat Leão de Judá, que seguia de Manaus para Jutaí",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal Barelândia",
+     "url": "https://barelandia.com.br/policia/base-arpao-2-apreende-112-quilos-de-drogas-em-embarcacao-no-amazonas/",
+     "ocorrencia_id": "OC-2694"
+    },
+    {
+     "data": "2026-12-17",
+     "titulo": "Cão farejador acha 6,6 kg de skunk em saco de bananas na embarcação Deus de Aliança V, na Base Arpão 2",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Gazeta da Amazônia",
+     "url": "https://gazetadaamazonia.com.br/18/12/2026/base-arpao-2-apreende-skunk/",
+     "ocorrencia_id": "OC-2695"
+    },
     {
      "data": "2026-12-17",
      "titulo": "Cão farejador ajuda a achar mais de 43 kg de pasta base de cocaína e skunk em polpas de abacaxi no barco Embaixador, na Base Arpão 2; mulher presa",
@@ -89,8 +107,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 5,
-    "kg": 366.5
+    "ocorrencias": 7,
+    "kg": 485.1
    }
   },
   {
