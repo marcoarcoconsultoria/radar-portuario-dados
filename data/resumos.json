@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-20",
  "resumos": [
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-19",
-   "titulo": "Mais de 160 kg de drogas em barcos na Base Arpão 2 e 267 kg de maconha na fronteira em Foz do Iguaçu marcam a semana",
+   "publicado_em": "2026-12-20",
+   "titulo": "Mais de 1,4 tonelada de maconha em rios da fronteira com o Paraguai e mais de 160 kg de drogas em barcos na Base Arpão 2 marcam a semana",
    "destaques": [
+    "Na fronteira com o Paraguai, a Operação Protetor apreendeu 904 kg de maconha às margens do Rio Iguatemi, em Japorã (MS), após denúncia de homens armados carregando embarcações, e 499 kg em Guaíra (PR), onde suspeitos passavam volumes de um barco para um carro às margens do Rio Paraná; em Foz do Iguaçu (PR), mais 267 kg foram achados depois que embarcação deixou a margem brasileira.",
     "Na Base Arpão 2, em Coari (AM), três fiscalizações de barcos em 17 de dezembro somaram mais de 160 kg de drogas: cerca de 112 kg no ferryboat Leão de Judá, 43,3 kg em polpas de abacaxi no barco Embaixador e 6,6 kg em saco de bananas na embarcação Deus de Aliança V.",
-    "Em Foz do Iguaçu (PR), PM e PF acharam 267 kg de maconha em carro abandonado depois que embarcação deixou a margem brasileira rumo ao Paraguai.",
     "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
     "No Porto de Manaus, guarnição da PM foi atacada por grupo na área da Balsa Amarela durante abordagem por suspeita de tráfico; um homem foi preso."
    ],
    "noticias": [
+    {
+     "data": "2026-12-12",
+     "titulo": "DOF, PF e BPFron apreendem 904 kg de maconha às margens do Rio Iguatemi, em Japorã, após denúncia de homens armados carregando embarcações com drogas",
+     "local": "Japorã (MS)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "A Crítica (Campo Grande)",
+     "url": "https://acritica.net/policia/apreensao-maconha-japora-rio-iguatemi/",
+     "ocorrencia_id": "OC-2696"
+    },
+    {
+     "data": "2026-12-11",
+     "titulo": "Operação Protetor flagra suspeitos passando volumes de embarcação para carro às margens do Rio Paraná e apreende 499 kg de maconha em Guaíra",
+     "local": "Guaíra (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Agência Gov",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/operacao-protetor-apreende-mais-de-1-9-mil-kg-de-drogas-em-acoes-integradas-no-parana-e-em-mato-grosso-do-sul",
+     "ocorrencia_id": "OC-2697"
+    },
     {
      "data": "2026-12-17",
      "titulo": "Base Arpão 2 acha cerca de 112 kg de skunk e pasta base de cocaína no porão do ferryboat Leão de Judá, que seguia de Manaus para Jutaí",
@@ -107,8 +125,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 7,
-    "kg": 485.1
+    "ocorrencias": 9,
+    "kg": 1888.1
    }
   },
   {

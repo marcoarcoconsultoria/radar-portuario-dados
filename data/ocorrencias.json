@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-19",
- "total": 124,
+ "atualizado_em": "2026-12-20",
+ "total": 126,
  "rows": [
   {
    "id": "OC-2401",
@@ -2480,6 +2480,46 @@
    "local_aproximado": false,
    "fonte": "Gazeta da Amazônia",
    "url": "https://gazetadaamazonia.com.br/18/12/2026/base-arpao-2-apreende-skunk/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2696",
+   "ano": 2026,
+   "data": "2026-12-12",
+   "local": "Zona rural de Japorã, às margens do Rio Iguatemi",
+   "uf": "MS",
+   "regiao": "Centro-Oeste",
+   "polo": "Rio Iguatemi · Japorã (MS)",
+   "x": 500.8,
+   "y": 745.9,
+   "lat": -23.89,
+   "lon": -54.4,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Após denúncia de homens armados carregando embarcações com drogas às margens do Rio Iguatemi, DOF, PF e BPFron acharam 904 kg de maconha (71 fardos e 62 tabletes) e um Toyota Fortuner de origem paraguaia. Suspeitos atiraram contra os policiais e fugiram. Ação da Operação Protetor das Fronteiras e Divisas.",
+   "kg": 904,
+   "local_aproximado": true,
+   "fonte": "A Crítica (Campo Grande)",
+   "url": "https://acritica.net/policia/apreensao-maconha-japora-rio-iguatemi/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2697",
+   "ano": 2026,
+   "data": "2026-12-11",
+   "local": "Comunidade Salamanca, zona rural de Guaíra, às margens do Rio Paraná",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Rio Paraná · Guaíra (PR)",
+   "x": 504.1,
+   "y": 750.8,
+   "lat": -24.08,
+   "lon": -54.26,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em patrulhamento às margens do Rio Paraná, equipes flagraram suspeitos passando volumes de uma embarcação para um Jeep Compass. Foram apreendidos 499 kg de maconha e o carro; os envolvidos fugiram pela mata e pelo rio. Ação da Operação Protetor entre 11 e 12 de dezembro.",
+   "kg": 499,
+   "local_aproximado": true,
+   "fonte": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/operacao-protetor-apreende-mais-de-1-9-mil-kg-de-drogas-em-acoes-integradas-no-parana-e-em-mato-grosso-do-sul",
    "ambito": "Embarcação ou hidrovia"
   }
  ]
