@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-20",
- "total": 126,
+ "atualizado_em": "2026-12-21",
+ "total": 129,
  "rows": [
   {
    "id": "OC-2401",
@@ -2521,6 +2521,66 @@
    "fonte": "Agência Gov",
    "url": "https://agenciagov.ebc.com.br/noticias/202612/operacao-protetor-apreende-mais-de-1-9-mil-kg-de-drogas-em-acoes-integradas-no-parana-e-em-mato-grosso-do-sul",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2698",
+   "ano": 2026,
+   "data": "2026-12-19",
+   "local": "Base Fluvial Arpão 2, Coari",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Rio Solimões · Coari",
+   "x": 275.7,
+   "y": 240.9,
+   "lat": -4.08,
+   "lon": -63.14,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em fiscalização da embarcação Maria Monteiro, que seguia de Tabatinga para Manaus, o cão farejador Sheriff indicou 13 tabletes de skunk, cerca de 3,1 kg, escondidos junto a uma haste de ferro dentro de uma mala. Dono da bagagem, de 18 anos, preso.",
+   "kg": 3.1,
+   "local_aproximado": false,
+   "fonte": "A Crítica",
+   "url": "https://www.acritica.com/policia/jovem-de-18-anos-e-preso-com-31-kg-de-skunk-em-embarcacao-no-am/",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2699",
+   "ano": 2026,
+   "data": "2026-12-19",
+   "local": "Rio Cuiabá, região do bairro Novo Terceiro, Cuiabá",
+   "uf": "MT",
+   "regiao": "Centro-Oeste",
+   "polo": "Rio Cuiabá · Cuiabá (MT)",
+   "x": 458.1,
+   "y": 534.2,
+   "lat": -15.6,
+   "lon": -56.1,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Em patrulhamento fluvial do Batalhão de Proteção Ambiental da PM, suspeito que atravessava o rio abandonou a embarcação e fugiu para a mata. Equipe achou cocaína, pasta base e maconha, duas pistolas (uma com registro de furto), 114 munições e cinco carregadores.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "RDNews",
+   "url": "https://www.rdnews.com.br/policia/batalhao-ambiental-apreende-drogas-duas-pistolas-e-114-municoes-durante-patrulhamento/253838",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2700",
+   "ano": 2026,
+   "data": "2026-12-17",
+   "local": "Portos do Rio de Janeiro e de Itaguaí",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "polo": "Porto do Rio de Janeiro",
+   "x": 766.2,
+   "y": 729.7,
+   "lat": -22.89,
+   "lon": -43.19,
+   "categoria": "Contrabando e descaminho",
+   "resumo": "Receita Federal apreendeu três contêineres vindos da China com cerca de 63,4 toneladas de mochilas infantis com indícios de falsificação, avaliadas em R$ 6 milhões. Elementos das marcas estavam encobertos por adesivos genéricos.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Diário do Rio",
+   "url": "https://diariodorio.com/economia/2026/12/17/receita-federal-apreende-carga-de-mochilas-falsificadas-avaliada-em-rs-6-milhoes.html",
+   "ambito": "Porto ou terminal"
   }
  ]
 }

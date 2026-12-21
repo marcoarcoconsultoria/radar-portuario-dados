@@ -1,20 +1,63 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "resumos": [
+  {
+   "edicao": 12,
+   "id": "2026-12-21",
+   "inicio": "2026-12-21",
+   "fim": "2026-12-27",
+   "publicado_em": "2026-12-21",
+   "titulo": "Semana de 21 a 27 de dezembro de 2026",
+   "destaques": [
+    "Sem ocorrências noticiadas até agora nesta semana."
+   ],
+   "noticias": [],
+   "numeros": {
+    "ocorrencias": 0,
+    "kg": 0
+   }
+  },
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
    "publicado_em": "2026-12-20",
-   "titulo": "Mais de 1,4 tonelada de maconha em rios da fronteira com o Paraguai e mais de 160 kg de drogas em barcos na Base Arpão 2 marcam a semana",
+   "titulo": "Mais de 1,4 tonelada de maconha em rios da fronteira com o Paraguai, mais de 160 kg de drogas em barcos na Base Arpão 2 e mochilas falsificadas nos portos do Rio marcam a semana",
    "destaques": [
     "Na fronteira com o Paraguai, a Operação Protetor apreendeu 904 kg de maconha às margens do Rio Iguatemi, em Japorã (MS), após denúncia de homens armados carregando embarcações, e 499 kg em Guaíra (PR), onde suspeitos passavam volumes de um barco para um carro às margens do Rio Paraná; em Foz do Iguaçu (PR), mais 267 kg foram achados depois que embarcação deixou a margem brasileira.",
     "Na Base Arpão 2, em Coari (AM), três fiscalizações de barcos em 17 de dezembro somaram mais de 160 kg de drogas: cerca de 112 kg no ferryboat Leão de Judá, 43,3 kg em polpas de abacaxi no barco Embaixador e 6,6 kg em saco de bananas na embarcação Deus de Aliança V.",
     "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
-    "No Porto de Manaus, guarnição da PM foi atacada por grupo na área da Balsa Amarela durante abordagem por suspeita de tráfico; um homem foi preso."
+    "Nos portos do Rio de Janeiro e de Itaguaí (RJ), a Receita Federal apreendeu 63,4 toneladas de mochilas infantis falsificadas vindas da China; no Rio Cuiabá (MT), suspeito abandonou embarcação durante patrulhamento fluvial e deixou drogas, duas pistolas e 114 munições."
    ],
    "noticias": [
+    {
+     "data": "2026-12-19",
+     "titulo": "Suspeito abandona embarcação e foge durante patrulhamento fluvial no Rio Cuiabá; PM acha drogas, duas pistolas e 114 munições escondidas na margem",
+     "local": "Cuiabá (MT)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "RDNews",
+     "url": "https://www.rdnews.com.br/policia/batalhao-ambiental-apreende-drogas-duas-pistolas-e-114-municoes-durante-patrulhamento/253838",
+     "ocorrencia_id": "OC-2699"
+    },
+    {
+     "data": "2026-12-19",
+     "titulo": "Cão farejador acha 3,1 kg de skunk em mala na embarcação Maria Monteiro, de Tabatinga para Manaus, na Base Arpão 2; jovem de 18 anos preso",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "A Crítica",
+     "url": "https://www.acritica.com/policia/jovem-de-18-anos-e-preso-com-31-kg-de-skunk-em-embarcacao-no-am/",
+     "ocorrencia_id": "OC-2698"
+    },
+    {
+     "data": "2026-12-17",
+     "titulo": "Receita Federal apreende 63,4 toneladas de mochilas infantis falsificadas em três contêineres vindos da China nos portos do Rio de Janeiro e de Itaguaí",
+     "local": "Rio de Janeiro (RJ)",
+     "categoria": "Contrabando e descaminho",
+     "fonte": "Diário do Rio",
+     "url": "https://diariodorio.com/economia/2026/12/17/receita-federal-apreende-carga-de-mochilas-falsificadas-avaliada-em-rs-6-milhoes.html",
+     "ocorrencia_id": "OC-2700"
+    },
     {
      "data": "2026-12-12",
      "titulo": "DOF, PF e BPFron apreendem 904 kg de maconha às margens do Rio Iguatemi, em Japorã, após denúncia de homens armados carregando embarcações com drogas",
@@ -125,8 +168,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 9,
-    "kg": 1888.1
+    "ocorrencias": 12,
+    "kg": 1891.2
    }
   },
   {
