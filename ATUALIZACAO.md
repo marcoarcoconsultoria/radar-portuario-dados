@@ -25,9 +25,9 @@ x = round((X - 2791531.40873) * k, 1); y = round(-(Y - 10585904.489) * k, 1)
 
 ## Resumos (`data/resumos.json`)
 - Atualização DIÁRIA, logo após a meia-noite (Manaus). A edição cobre a semana de segunda a domingo e é atualizada todo dia.
-- Mais nova primeiro em `resumos`. Toda segunda-feira nasce uma edição nova.
+- Mais nova primeiro em `resumos`. A edição de uma semana nova (segunda a domingo) só é criada quando aparecer a PRIMEIRA notícia daquela semana. Enquanto a semana nova não tiver nenhuma notícia, não criar edição vazia: a edição anterior continua sendo a primeira da lista (a "Atual" do site).
 - Campos: `edicao` (número sequencial), `id` (data da segunda-feira), `inicio`, `fim`, `publicado_em` (data da última verificação, atualizada todo dia), `titulo`, `destaques` (2 a 4 frases), `noticias` (mais nova primeiro: `data`, `titulo`, `local`, `categoria`, `fonte`, `url`, `ocorrencia_id`), `numeros` (`ocorrencias`, `kg`).
 - Texto impessoal, sem primeira pessoa, sem travessões.
-- Dia sem novidade: só atualizar `publicado_em` e `atualizado_em`. Edição nova sem notícia ainda: destaques ["Sem ocorrências noticiadas até agora nesta semana."].
+- Dia sem novidade: só atualizar `publicado_em` e `atualizado_em`. Nunca publicar edição sem notícia.
 
 Ao final, atualizar `atualizado_em` nos dois arquivos.
