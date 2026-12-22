@@ -1,20 +1,83 @@
 {
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-22",
  "resumos": [
+  {
+   "edicao": 12,
+   "id": "2026-12-21",
+   "inicio": "2026-12-21",
+   "fim": "2026-12-27",
+   "publicado_em": "2026-12-22",
+   "titulo": "Balanço das bases fluviais do Amazonas abre a semana: mais de 12 toneladas de drogas apreendidas em barcos em 2026",
+   "destaques": [
+    "A SSP-AM divulgou que as bases fluviais Arpão 1, 2 e 3 e Tiradentes somaram, de janeiro ao início de dezembro, mais de 12,2 toneladas de drogas apreendidas em fiscalizações de embarcações, 84 presos, 12 barcos e 22 armas de fogo, com prejuízo estimado de mais de R$ 298 milhões ao crime.",
+    "Maior caso do ano nas bases: cerca de 2,5 toneladas de drogas apreendidas em junho em embarcação fiscalizada na Base Arpão 2, em Coari, com quatro presos."
+   ],
+   "noticias": [
+    {
+     "data": "2026-12-21",
+     "titulo": "Bases fluviais do Amazonas somam mais de 12,2 toneladas de drogas apreendidas em embarcações e R$ 298 milhões de prejuízo ao crime em 2026",
+     "local": "Amazonas",
+     "categoria": "Operação policial",
+     "fonte": "Portal do Lobão (Agência Amazonas)",
+     "url": "https://portaldolobao.com.br/bases-fluviais-do-amazonas-resultaram-em-mais-de-r-298-milhoes-em-danos-ao-crime-em-2026/",
+     "ocorrencia_id": null
+    }
+   ],
+   "numeros": {
+    "ocorrencias": 0,
+    "kg": 0
+   }
+  },
   {
    "edicao": 11,
    "id": "2026-12-14",
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "publicado_em": "2026-12-20",
-   "titulo": "Mais de 1,4 tonelada de maconha em rios da fronteira com o Paraguai, mais de 160 kg de drogas em barcos na Base Arpão 2 e mochilas falsificadas nos portos do Rio marcam a semana",
+   "publicado_em": "2026-12-22",
+   "titulo": "Quase 2 toneladas de maconha em rios da fronteira com o Paraguai, mais de 160 kg de drogas em barcos na Base Arpão 2 e presos no terminal de contêineres de Paranaguá marcam a semana",
    "destaques": [
-    "Na fronteira com o Paraguai, a Operação Protetor apreendeu 904 kg de maconha às margens do Rio Iguatemi, em Japorã (MS), após denúncia de homens armados carregando embarcações, e 499 kg em Guaíra (PR), onde suspeitos passavam volumes de um barco para um carro às margens do Rio Paraná; em Foz do Iguaçu (PR), mais 267 kg foram achados depois que embarcação deixou a margem brasileira.",
-    "Na Base Arpão 2, em Coari (AM), três fiscalizações de barcos em 17 de dezembro somaram mais de 160 kg de drogas: cerca de 112 kg no ferryboat Leão de Judá, 43,3 kg em polpas de abacaxi no barco Embaixador e 6,6 kg em saco de bananas na embarcação Deus de Aliança V.",
-    "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou cerca de 31 kg de cocaína no sistema de refrigeração de contêiner de frango congelado que seguiria para Durban, na África do Sul.",
+    "Na fronteira com o Paraguai, a Operação Protetor apreendeu 904 kg de maconha às margens do Rio Iguatemi, em Japorã (MS), e 499 kg em Guaíra (PR); em Foz do Iguaçu (PR), embarcações vindas do Paraguai deixaram mais 267 kg, 178,1 kg e cerca de 300 kg de maconha na margem brasileira do rio Paraná ao longo da semana.",
+    "Na Base Arpão 2, em Coari (AM), três fiscalizações de barcos em 17 de dezembro somaram mais de 160 kg de drogas: cerca de 112 kg no ferryboat Leão de Judá, 43,3 kg em polpas de abacaxi no barco Embaixador e 6,6 kg em saco de bananas na embarcação Deus de Aliança V; em Óbidos (PA), a Base Candiru achou 6,5 kg entre coletes salva-vidas do empurrador Lunave II.",
+    "No Paraná e em Santa Catarina, a PF prendeu duas pessoas que tentavam introduzir cerca de 20 kg de drogas no Terminal de Contêineres de Paranaguá, e a Receita Federal achou cerca de 31 kg de cocaína em contêiner de frango congelado no complexo portuário de Itajaí e Navegantes.",
     "Nos portos do Rio de Janeiro e de Itaguaí (RJ), a Receita Federal apreendeu 63,4 toneladas de mochilas infantis falsificadas vindas da China; no Rio Cuiabá (MT), suspeito abandonou embarcação durante patrulhamento fluvial e deixou drogas, duas pistolas e 114 munições."
    ],
    "noticias": [
+    {
+     "data": "2026-12-20",
+     "titulo": "PF e PM acham cerca de 300 kg de maconha deixados por barco vindo do Paraguai perto da Ponte da Amizade, em Foz do Iguaçu",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal Mato Grosso (nota da PF)",
+     "url": "https://portalmatogrosso.com.br/pf-e-pm-pr-apreendem-300-kg-de-maconha-em-foz-do-iguacu-pr/",
+     "ocorrencia_id": "OC-2704"
+    },
+    {
+     "data": "2026-12-19",
+     "titulo": "Base Candiru acha 6,5 kg de skunk e oxi entre coletes salva-vidas do empurrador Lunave II e prende cozinheira em Óbidos",
+     "local": "Óbidos (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "O Impacto",
+     "url": "https://oimpacto.com.br/2026/12/acao-integrada-resulta-na-apreensao-de-65-quilos-de-drogas-na-area-fluvial-de-obidos/",
+     "ocorrencia_id": "OC-2703"
+    },
+    {
+     "data": "2026-12-18",
+     "titulo": "PF e PM acham 178,1 kg de maconha descarregados por embarcação vinda do Paraguai perto do Marco das Três Fronteiras",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Repórter Rondônia (nota da PF)",
+     "url": "https://www.reporterrondonia.com/2026/12/pf-e-pm-apreendem-178-kg-de-maconha-em.html",
+     "ocorrencia_id": "OC-2702"
+    },
+    {
+     "data": "2026-12-16",
+     "titulo": "PF prende em flagrante duas pessoas que tentavam introduzir cerca de 20 kg de drogas no Terminal de Contêineres de Paranaguá",
+     "local": "Paranaguá (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "TVCI",
+     "url": "https://tvci.com.br/paranagua/dois-individuos-sao-presos-em-flagrante-por-trafico-internacional-de-drogas-em-paranagua/",
+     "ocorrencia_id": "OC-2701"
+    },
     {
      "data": "2026-12-19",
      "titulo": "Suspeito abandona embarcação e foge durante patrulhamento fluvial no Rio Cuiabá; PM acha drogas, duas pistolas e 114 munições escondidas na margem",
@@ -152,8 +215,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 12,
-    "kg": 1891.2
+    "ocorrencias": 16,
+    "kg": 2395.8
    }
   },
   {
