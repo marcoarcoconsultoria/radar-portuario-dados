@@ -1,18 +1,47 @@
 {
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
  "resumos": [
   {
    "edicao": 12,
    "id": "2026-12-21",
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
-   "publicado_em": "2026-12-22",
-   "titulo": "Balanço das bases fluviais do Amazonas abre a semana: mais de 12 toneladas de drogas apreendidas em barcos em 2026",
+   "publicado_em": "2026-12-23",
+   "titulo": "574 kg de skunk em carreta embarcada em Óbidos, cocaína em navio no Porto de Itapoá e oxi em garrafas de cerveja na Base Arpão 2 abrem a semana",
    "destaques": [
-    "A SSP-AM divulgou que as bases fluviais Arpão 1, 2 e 3 e Tiradentes somaram, de janeiro ao início de dezembro, mais de 12,2 toneladas de drogas apreendidas em fiscalizações de embarcações, 84 presos, 12 barcos e 22 armas de fogo, com prejuízo estimado de mais de R$ 298 milhões ao crime.",
-    "Maior caso do ano nas bases: cerca de 2,5 toneladas de drogas apreendidas em junho em embarcação fiscalizada na Base Arpão 2, em Coari, com quatro presos."
+    "Em Óbidos (PA), a Base Candiru achou 574 kg de skunk em compartimento oculto no fundo de carreta transportada por embarcação, a maior apreensão das bases fluviais do Pará em 2026.",
+    "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos.",
+    "Na Base Arpão 2, em Coari (AM), mulher foi presa com 15,4 kg de oxi escondidos em garrafas de cerveja no ferryboat Vitória Régia, que vinha de Tabatinga.",
+    "A SSP-AM divulgou que as bases fluviais do Amazonas somaram em 2026 mais de 12,2 toneladas de drogas apreendidas em embarcações, 84 presos e prejuízo estimado de mais de R$ 298 milhões ao crime."
    ],
    "noticias": [
+    {
+     "data": "2026-12-22",
+     "titulo": "Base Candiru acha 574 kg de skunk em compartimento oculto de carreta transportada por embarcação, maior apreensão das bases fluviais do Pará em 2026",
+     "local": "Óbidos (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "O Liberal",
+     "url": "https://www.oliberal.com/policia/base-fluvial-candiru-apreende-574-quilos-de-skunk-escondidos-em-carreta-em-obidos-no-para-1.1206728",
+     "ocorrencia_id": "OC-2706"
+    },
+    {
+     "data": "2026-12-22",
+     "titulo": "Mulher é presa com 15,4 kg de oxi em garrafas de cerveja no ferryboat Vitória Régia, de Tabatinga para Manaus",
+     "local": "Coari (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal de Doduro",
+     "url": "https://portaldedoduro.com/2026/12/22/mulher-e-presa-com-154-kg-de-drogas-escondidos-em-garrafas-de-cerveja-em-ferryboat-de-tabatinga/",
+     "ocorrencia_id": "OC-2707"
+    },
+    {
+     "data": "2026-12-21",
+     "titulo": "PF acha 16,5 kg de cocaína em compartimento interno de navio dinamarquês com destino ao Marrocos no Porto de Itapoá",
+     "local": "Itapoá (SC)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Ponta Porã Informa",
+     "url": "https://www.pontaporainforma.com.br/pf-apreende-165-kg-de-drogas",
+     "ocorrencia_id": "OC-2705"
+    },
     {
      "data": "2026-12-21",
      "titulo": "Bases fluviais do Amazonas somam mais de 12,2 toneladas de drogas apreendidas em embarcações e R$ 298 milhões de prejuízo ao crime em 2026",
@@ -24,8 +53,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 0,
-    "kg": 0
+    "ocorrencias": 3,
+    "kg": 605.9
    }
   },
   {
