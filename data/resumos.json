@@ -1,20 +1,47 @@
 {
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "resumos": [
   {
    "edicao": 12,
    "id": "2026-12-21",
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
-   "publicado_em": "2026-12-23",
-   "titulo": "574 kg de skunk em carreta embarcada em Óbidos, cocaína em navio no Porto de Itapoá e oxi em garrafas de cerveja na Base Arpão 2 abrem a semana",
+   "publicado_em": "2026-12-24",
+   "titulo": "574 kg de skunk em carreta embarcada em Óbidos, cocaína em navio no Porto de Itapoá e R$ 50 milhões em cargas irregulares no Porto do Rio marcam a semana",
    "destaques": [
-    "Em Óbidos (PA), a Base Candiru achou 574 kg de skunk em compartimento oculto no fundo de carreta transportada por embarcação, a maior apreensão das bases fluviais do Pará em 2026.",
+    "Em Óbidos (PA), a Base Candiru achou 574 kg de skunk em compartimento oculto no fundo de carreta transportada por embarcação, a maior apreensão das bases fluviais do Pará em 2026; na Base Arpão 2, em Coari (AM), mulher foi presa com 15,4 kg de oxi em garrafas de cerveja no ferryboat Vitória Régia.",
     "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos.",
-    "Na Base Arpão 2, em Coari (AM), mulher foi presa com 15,4 kg de oxi escondidos em garrafas de cerveja no ferryboat Vitória Régia, que vinha de Tabatinga.",
-    "A SSP-AM divulgou que as bases fluviais do Amazonas somaram em 2026 mais de 12,2 toneladas de drogas apreendidas em embarcações, 84 presos e prejuízo estimado de mais de R$ 298 milhões ao crime."
+    "No Porto do Rio de Janeiro, a Receita Federal reteve cinco contêineres vindos da China com 111 toneladas de mercadorias com indícios de falsificação e falsa declaração, avaliadas em cerca de R$ 50 milhões.",
+    "Na Bahia, a FICCO prendeu em Feira de Santana o apontado líder de organização que usava barcos pesqueiros para levar cocaína à Europa; em Santos (SP), três réus foram condenados pelo envio de mais de 1,6 tonelada de cocaína em veleiro para a Espanha."
    ],
    "noticias": [
+    {
+     "data": "2026-12-23",
+     "titulo": "Receita Federal retém cinco contêineres vindos da China com 111 toneladas de mercadorias irregulares, avaliadas em R$ 50 milhões, no Porto do Rio",
+     "local": "Rio de Janeiro (RJ)",
+     "categoria": "Contrabando e descaminho",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+     "ocorrencia_id": "OC-2708"
+    },
+    {
+     "data": "2026-12-23",
+     "titulo": "Advogado e dois empresários são condenados em Santos pelo envio de mais de 1,6 tonelada de cocaína em veleiro para a Espanha",
+     "local": "Santos (SP)",
+     "categoria": "Operação policial",
+     "fonte": "A Tribuna",
+     "url": "https://www.atribuna.com.br/noticias/policia/empresarios-e-advogado-s-o-condenados-em-santos-por-envolvimento-em-trafico-internacional-via-veleiro-para-a-espanha-1.541162",
+     "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-22",
+     "titulo": "FICCO/BA prende em Feira de Santana líder de organização que usava barcos pesqueiros para enviar cocaína à Europa, alvo da Operação Anansi",
+     "local": "Feira de Santana (BA)",
+     "categoria": "Operação policial",
+     "fonte": "Correio",
+     "url": "https://www.correio24horas.com.br/minha-bahia/lider-de-organizacao-que-traficava-cocaina-para-a-europa-e-movimentou-r-1-bilhao-e-preso-na-bahia-1226",
+     "ocorrencia_id": "OC-2709"
+    },
     {
      "data": "2026-12-22",
      "titulo": "Base Candiru acha 574 kg de skunk em compartimento oculto de carreta transportada por embarcação, maior apreensão das bases fluviais do Pará em 2026",
@@ -53,7 +80,7 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 3,
+    "ocorrencias": 5,
     "kg": 605.9
    }
   },

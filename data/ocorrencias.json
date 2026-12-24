@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-23",
- "total": 136,
+ "atualizado_em": "2026-12-24",
+ "total": 138,
  "rows": [
   {
    "id": "OC-2401",
@@ -2721,6 +2721,46 @@
    "fonte": "Portal de Doduro",
    "url": "https://portaldedoduro.com/2026/12/22/mulher-e-presa-com-154-kg-de-drogas-escondidos-em-garrafas-de-cerveja-em-ferryboat-de-tabatinga/",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2708",
+   "ano": 2026,
+   "data": "2026-12-23",
+   "local": "Porto do Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "polo": "Porto do Rio de Janeiro",
+   "x": 766.2,
+   "y": 729.7,
+   "lat": -22.89,
+   "lon": -43.19,
+   "categoria": "Contrabando e descaminho",
+   "resumo": "Receita Federal reteve cinco contêineres vindos da China com 111 toneladas de mercadorias, avaliadas em cerca de R$ 50 milhões, por indícios de falsa declaração e falsificação: camisas de clubes, óculos, cosméticos, 100 mil adesivos de marcas e 500 celulares. Data da notícia; a retenção ocorreu na mesma semana.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2709",
+   "ano": 2026,
+   "data": "2026-12-22",
+   "local": "Feira de Santana",
+   "uf": "BA",
+   "regiao": "Nordeste",
+   "polo": "Feira de Santana (BA)",
+   "x": 887.7,
+   "y": 459.3,
+   "lat": -12.27,
+   "lon": -38.97,
+   "categoria": "Operação policial",
+   "resumo": "FICCO/BA, PF e PM prenderam foragido apontado como líder de organização alvo da Operação Anansi, que usava barcos pesqueiros com apoio no litoral do extremo sul da Bahia para enviar cocaína à Europa e teria movimentado cerca de R$ 1 bilhão.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Correio",
+   "url": "https://www.correio24horas.com.br/minha-bahia/lider-de-organizacao-que-traficava-cocaina-para-a-europa-e-movimentou-r-1-bilhao-e-preso-na-bahia-1226",
+   "ambito": "Fora do porto"
   }
  ]
 }
