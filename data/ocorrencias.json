@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-24",
- "total": 138,
+ "atualizado_em": "2026-12-25",
+ "total": 139,
  "rows": [
   {
    "id": "OC-2401",
@@ -2760,6 +2760,26 @@
    "local_aproximado": false,
    "fonte": "Correio",
    "url": "https://www.correio24horas.com.br/minha-bahia/lider-de-organizacao-que-traficava-cocaina-para-a-europa-e-movimentou-r-1-bilhao-e-preso-na-bahia-1226",
+   "ambito": "Fora do porto"
+  },
+  {
+   "id": "OC-2710",
+   "ano": 2026,
+   "data": "2026-12-21",
+   "local": "Orla do Ervino, São Francisco do Sul",
+   "uf": "SC",
+   "regiao": "Sul",
+   "polo": "São Francisco do Sul (SC)",
+   "x": 633.8,
+   "y": 808.6,
+   "lat": -26.24,
+   "lon": -48.64,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PM achou 68 kg de cocaína em tabletes embalados e amarrados em cordas na praia do bairro Ervino. Segundo a PM, a droga teria como destino o Porto de São Francisco do Sul e seguiria de navio para a Europa. Material enviado à PF de Joinville. Ninguém preso. Data da notícia; a apreensão ocorreu na semana anterior.",
+   "kg": 68,
+   "local_aproximado": true,
+   "fonte": "NSC Total",
+   "url": "https://www.nsctotal.com.br/seguranca/cocaina-que-tinha-como-destino-a-europa-e-encontrada-no-meio-da-praia-e-duas-apreensoes-causam-prejuizos-de-r-8-milhoes-ao-trafico-em-sc",
    "ambito": "Fora do porto"
   }
  ]
