@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
  "resumos": [
   {
    "edicao": 12,
    "id": "2026-12-21",
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
-   "publicado_em": "2026-12-25",
+   "publicado_em": "2026-12-26",
    "titulo": "574 kg de skunk em carreta embarcada em Óbidos, cocaína em navio no Porto de Itapoá e R$ 50 milhões em cargas irregulares no Porto do Rio marcam a semana",
    "destaques": [
     "Em Óbidos (PA), a Base Candiru achou 574 kg de skunk em compartimento oculto no fundo de carreta transportada por embarcação, a maior apreensão das bases fluviais do Pará em 2026; na Base Arpão 2, em Coari (AM), mulher foi presa com 15,4 kg de oxi em garrafas de cerveja no ferryboat Vitória Régia.",
-    "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos; no litoral norte catarinense, a PM recolheu 68 kg de cocaína na orla do Ervino, em São Francisco do Sul, que seguiria pelo porto local para a Europa.",
+    "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos; no litoral norte catarinense, a PM recolheu 68 kg de cocaína na orla do Ervino, em São Francisco do Sul, que seguiria pelo porto local para a Europa. Em Foz do Iguaçu (PR), PF e PM prenderam dois homens e apreenderam 111,9 kg de maconha descarregados de embarcação vinda do Paraguai na margem do rio Paraná.",
     "No Porto do Rio de Janeiro, a Receita Federal reteve cinco contêineres vindos da China com 111 toneladas de mercadorias com indícios de falsificação e falsa declaração, avaliadas em cerca de R$ 50 milhões.",
     "Na Bahia, a FICCO prendeu em Feira de Santana o apontado líder de organização que usava barcos pesqueiros para levar cocaína à Europa; em Santos (SP), três réus foram condenados pelo envio de mais de 1,6 tonelada de cocaína em veleiro para a Espanha."
    ],
@@ -41,6 +41,15 @@
      "fonte": "A Tribuna",
      "url": "https://www.atribuna.com.br/noticias/policia/empresarios-e-advogado-s-o-condenados-em-santos-por-envolvimento-em-trafico-internacional-via-veleiro-para-a-espanha-1.541162",
      "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-22",
+     "titulo": "PF e PM prendem dois e apreendem 111,9 kg de maconha descarregados de embarcação vinda do Paraguai em rampa do rio Paraná, em Foz do Iguaçu",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "O Paraná",
+     "url": "https://oparana.com.br/policial/pf-e-pmpr-prendem-duas-pessoas-e-apreendem-mais-de-110-kg-de-maconha-em-foz-do-iguacu/",
+     "ocorrencia_id": "OC-2711"
     },
     {
      "data": "2026-12-22",
@@ -98,8 +107,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 6,
-    "kg": 673.9
+    "ocorrencias": 7,
+    "kg": 785.8
    }
   },
   {

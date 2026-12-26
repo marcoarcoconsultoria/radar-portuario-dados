@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-25",
- "total": 139,
+ "atualizado_em": "2026-12-26",
+ "total": 140,
  "rows": [
   {
    "id": "OC-2401",
@@ -2781,6 +2781,26 @@
    "fonte": "NSC Total",
    "url": "https://www.nsctotal.com.br/seguranca/cocaina-que-tinha-como-destino-a-europa-e-encontrada-no-meio-da-praia-e-duas-apreensoes-causam-prejuizos-de-r-8-milhoes-ao-trafico-em-sc",
    "ambito": "Fora do porto"
+  },
+  {
+   "id": "OC-2711",
+   "ano": 2026,
+   "data": "2026-12-22",
+   "local": "Rampa na margem brasileira do rio Paraná, Foz do Iguaçu",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Rio Paraná · Foz do Iguaçu (PR)",
+   "x": 496.5,
+   "y": 788.4,
+   "lat": -25.55,
+   "lon": -54.59,
+   "categoria": "Apreensão de drogas",
+   "resumo": "PF e PM flagraram embarcação vinda do Paraguai descarregando volumes em rampa na margem brasileira do rio Paraná. Foram apreendidos 111,9 kg de maconha prensada e dois carros; duas pessoas presas em flagrante.",
+   "kg": 111.9,
+   "local_aproximado": false,
+   "fonte": "O Paraná",
+   "url": "https://oparana.com.br/policial/pf-e-pmpr-prendem-duas-pessoas-e-apreendem-mais-de-110-kg-de-maconha-em-foz-do-iguacu/",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }
