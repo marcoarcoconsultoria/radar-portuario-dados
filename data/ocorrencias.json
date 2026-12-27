@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-26",
- "total": 140,
+ "atualizado_em": "2026-12-27",
+ "total": 142,
  "rows": [
   {
    "id": "OC-2401",
@@ -2801,6 +2801,46 @@
    "fonte": "O Paraná",
    "url": "https://oparana.com.br/policial/pf-e-pmpr-prendem-duas-pessoas-e-apreendem-mais-de-110-kg-de-maconha-em-foz-do-iguacu/",
    "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2712",
+   "ano": 2026,
+   "data": "2026-12-24",
+   "local": "Margem brasileira do rio Paraná, região da Avenida Beira Rio, Foz do Iguaçu",
+   "uf": "PR",
+   "regiao": "Sul",
+   "polo": "Rio Paraná · Foz do Iguaçu (PR)",
+   "x": 496.5,
+   "y": 788.4,
+   "lat": -25.55,
+   "lon": -54.59,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Na véspera de Natal, PF e PM acharam quatro volumes com 54,6 kg de maconha tipo capulho perto de trilha na mata, na margem brasileira do rio Paraná, após travessia de embarcação vinda do Paraguai. Ninguém preso; material levado à PF de Foz do Iguaçu.",
+   "kg": 54.6,
+   "local_aproximado": false,
+   "fonte": "TMC",
+   "url": "https://tmc.com.br/brasil/pf-e-pm-apreendem-546-quilos-de-maconha-capulho-em-foz-do-iguacu",
+   "ambito": "Embarcação ou hidrovia"
+  },
+  {
+   "id": "OC-2713",
+   "ano": 2026,
+   "data": "2026-12-22",
+   "local": "Porto de embarque de Breves, Marajó",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Breves (PA)",
+   "x": 600.6,
+   "y": 178.3,
+   "lat": -1.68,
+   "lon": -50.48,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Após denúncias e vigilância no porto, a Polícia Civil prendeu em flagrante morador de Melgaço com duas embalagens de substância semelhante a cocaína quando ia embarcar em lancha comercial de Breves para Melgaço. Peso não informado.",
+   "kg": null,
+   "local_aproximado": false,
+   "fonte": "Portal Debate",
+   "url": "https://debatecarajas.com.br/homem-e-preso-com-cocaina-ao-tentar-embarcar-em-lancha-no-interior-do-para/",
+   "ambito": "Porto ou terminal"
   }
  ]
 }

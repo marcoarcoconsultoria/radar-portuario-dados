@@ -1,20 +1,38 @@
 {
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "resumos": [
   {
    "edicao": 12,
    "id": "2026-12-21",
    "inicio": "2026-12-21",
    "fim": "2026-12-27",
-   "publicado_em": "2026-12-26",
+   "publicado_em": "2026-12-27",
    "titulo": "574 kg de skunk em carreta embarcada em Óbidos, cocaína em navio no Porto de Itapoá e R$ 50 milhões em cargas irregulares no Porto do Rio marcam a semana",
    "destaques": [
     "Em Óbidos (PA), a Base Candiru achou 574 kg de skunk em compartimento oculto no fundo de carreta transportada por embarcação, a maior apreensão das bases fluviais do Pará em 2026; na Base Arpão 2, em Coari (AM), mulher foi presa com 15,4 kg de oxi em garrafas de cerveja no ferryboat Vitória Régia.",
-    "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos; no litoral norte catarinense, a PM recolheu 68 kg de cocaína na orla do Ervino, em São Francisco do Sul, que seguiria pelo porto local para a Europa. Em Foz do Iguaçu (PR), PF e PM prenderam dois homens e apreenderam 111,9 kg de maconha descarregados de embarcação vinda do Paraguai na margem do rio Paraná.",
+    "No Porto de Itapoá (SC), a PF achou cerca de 16,5 kg de cocaína em compartimento interno de navio de bandeira dinamarquesa com destino ao Marrocos; no litoral norte catarinense, a PM recolheu 68 kg de cocaína na orla do Ervino, em São Francisco do Sul, que seguiria pelo porto local para a Europa. Em Foz do Iguaçu (PR), PF e PM prenderam dois homens e apreenderam 111,9 kg de maconha descarregados de embarcação vinda do Paraguai na margem do rio Paraná; na véspera de Natal, mais 54,6 kg de maconha deixados por barco paraguaio foram achados na mesma margem.",
     "No Porto do Rio de Janeiro, a Receita Federal reteve cinco contêineres vindos da China com 111 toneladas de mercadorias com indícios de falsificação e falsa declaração, avaliadas em cerca de R$ 50 milhões.",
-    "Na Bahia, a FICCO prendeu em Feira de Santana o apontado líder de organização que usava barcos pesqueiros para levar cocaína à Europa; em Santos (SP), três réus foram condenados pelo envio de mais de 1,6 tonelada de cocaína em veleiro para a Espanha."
+    "Na Bahia, a FICCO prendeu em Feira de Santana o apontado líder de organização que usava barcos pesqueiros para levar cocaína à Europa; em Santos (SP), três réus foram condenados pelo envio de mais de 1,6 tonelada de cocaína em veleiro para a Espanha. No Marajó (PA), homem foi preso com cocaína ao embarcar em lancha no porto de Breves."
    ],
    "noticias": [
+    {
+     "data": "2026-12-24",
+     "titulo": "PF e PM acham 54,6 kg de maconha capulho deixados por embarcação vinda do Paraguai na margem do rio Paraná, em Foz do Iguaçu",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "TMC",
+     "url": "https://tmc.com.br/brasil/pf-e-pm-apreendem-546-quilos-de-maconha-capulho-em-foz-do-iguacu",
+     "ocorrencia_id": "OC-2712"
+    },
+    {
+     "data": "2026-12-23",
+     "titulo": "Polícia Civil do Amazonas fecha 2026 com recorde de 17,1 toneladas de drogas apreendidas e 11 embarcações retidas",
+     "local": "Amazonas",
+     "categoria": "Operação policial",
+     "fonte": "Polícia Civil do Amazonas",
+     "url": "https://www.policiacivil.am.gov.br/?p=34666",
+     "ocorrencia_id": null
+    },
     {
      "data": "2026-12-23",
      "titulo": "Pescador avista pacote no mar e PM recolhe cerca de 36 kg de cocaína no costão da Praia do Estaleiro, em Porto Belo",
@@ -41,6 +59,15 @@
      "fonte": "A Tribuna",
      "url": "https://www.atribuna.com.br/noticias/policia/empresarios-e-advogado-s-o-condenados-em-santos-por-envolvimento-em-trafico-internacional-via-veleiro-para-a-espanha-1.541162",
      "ocorrencia_id": null
+    },
+    {
+     "data": "2026-12-22",
+     "titulo": "Homem é preso com cocaína ao tentar embarcar em lancha no porto de Breves, no Marajó, rumo a Melgaço",
+     "local": "Breves (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal Debate",
+     "url": "https://debatecarajas.com.br/homem-e-preso-com-cocaina-ao-tentar-embarcar-em-lancha-no-interior-do-para/",
+     "ocorrencia_id": "OC-2713"
     },
     {
      "data": "2026-12-22",
@@ -107,8 +134,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 7,
-    "kg": 785.8
+    "ocorrencias": 9,
+    "kg": 840.4
    }
   },
   {
