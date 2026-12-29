@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-28",
- "total": 142,
+ "atualizado_em": "2026-12-29",
+ "total": 143,
  "rows": [
   {
    "id": "OC-2401",
@@ -2841,6 +2841,26 @@
    "fonte": "Portal Debate",
    "url": "https://debatecarajas.com.br/homem-e-preso-com-cocaina-ao-tentar-embarcar-em-lancha-no-interior-do-para/",
    "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2714",
+   "ano": 2026,
+   "data": "2026-12-28",
+   "local": "Base Fluvial Candiru, Estreito de Óbidos",
+   "uf": "PA",
+   "regiao": "Norte",
+   "polo": "Óbidos (PA)",
+   "x": 471.1,
+   "y": 183.9,
+   "lat": -1.9,
+   "lon": -55.52,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Na madrugada, equipes da Base Candiru acharam 13 tabletes no setor de cargas de uma embarcação, escondidos em uma caixa de som e em um aspirador de pó: 6,2 kg de material semelhante a skunk e 6,4 kg semelhante a oxi, avaliados em R$ 126 mil. Quarta apreensão da base em dezembro. Ninguém preso.",
+   "kg": 12.6,
+   "local_aproximado": false,
+   "fonte": "Portal Debate",
+   "url": "https://debatecarajas.com.br/base-candiru-realiza-quarta-apreensao-de-drogas-e-ultrapassa-meia-tonelada-em-dezembro/",
+   "ambito": "Embarcação ou hidrovia"
   }
  ]
 }

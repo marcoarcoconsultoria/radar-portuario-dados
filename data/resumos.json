@@ -1,6 +1,33 @@
 {
- "atualizado_em": "2026-12-28",
+ "atualizado_em": "2026-12-29",
  "resumos": [
+  {
+   "edicao": 13,
+   "id": "2026-12-28",
+   "inicio": "2026-12-28",
+   "fim": "2027-01-03",
+   "publicado_em": "2026-12-29",
+   "titulo": "Base Candiru acha 12,6 kg de skunk e oxi em caixa de som e aspirador de pó em embarcação em Óbidos e abre a semana",
+   "destaques": [
+    "Em Óbidos (PA), a Base Candiru achou 13 tabletes, 6,2 kg de material semelhante a skunk e 6,4 kg semelhante a oxi, escondidos em uma caixa de som e em um aspirador de pó no setor de cargas de uma embarcação, avaliados em R$ 126 mil.",
+    "Foi a quarta apreensão da base em dezembro, mês em que o total ultrapassou meia tonelada, puxado pelos 574 kg de skunk achados em carreta embarcada no dia 22."
+   ],
+   "noticias": [
+    {
+     "data": "2026-12-28",
+     "titulo": "Base Candiru acha 12,6 kg de skunk e oxi escondidos em caixa de som e aspirador de pó em embarcação em Óbidos",
+     "local": "Óbidos (PA)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Portal Debate",
+     "url": "https://debatecarajas.com.br/base-candiru-realiza-quarta-apreensao-de-drogas-e-ultrapassa-meia-tonelada-em-dezembro/",
+     "ocorrencia_id": "OC-2714"
+    }
+   ],
+   "numeros": {
+    "ocorrencias": 1,
+    "kg": 12.6
+   }
+  },
   {
    "edicao": 12,
    "id": "2026-12-21",
