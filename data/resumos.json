@@ -1,18 +1,37 @@
 {
- "atualizado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
  "resumos": [
   {
    "edicao": 13,
    "id": "2026-12-28",
    "inicio": "2026-12-28",
    "fim": "2027-01-03",
-   "publicado_em": "2026-12-29",
-   "titulo": "Base Candiru acha 12,6 kg de skunk e oxi em caixa de som e aspirador de pó em embarcação em Óbidos e abre a semana",
+   "publicado_em": "2026-12-30",
+   "titulo": "Rio Paraná tem 109,1 kg de maconha após travessia do Paraguai e Base Candiru acha drogas em caixa de som em Óbidos",
    "destaques": [
-    "Em Óbidos (PA), a Base Candiru achou 13 tabletes, 6,2 kg de material semelhante a skunk e 6,4 kg semelhante a oxi, escondidos em uma caixa de som e em um aspirador de pó no setor de cargas de uma embarcação, avaliados em R$ 126 mil.",
-    "Foi a quarta apreensão da base em dezembro, mês em que o total ultrapassou meia tonelada, puxado pelos 574 kg de skunk achados em carreta embarcada no dia 22."
+    "Em Foz do Iguaçu (PR), BPFRON e PF avistaram embarcação vinda do Paraguai atracando na margem brasileira do rio Paraná e acharam seis fardos com 109,1 kg de maconha tipo capulho; ninguém foi preso.",
+    "Em Óbidos (PA), a Base Candiru achou 12,6 kg de material semelhante a skunk e oxi escondidos em uma caixa de som e em um aspirador de pó no setor de cargas de uma embarcação, quarta apreensão da base em dezembro.",
+    "No Porto do Rio de Janeiro, o NEPOM/RJ da PF prendeu foragido desde 2019 por falsificação de documentos quando dirigia caminhão de contêiner dentro da área portuária."
    ],
    "noticias": [
+    {
+     "data": "2026-12-29",
+     "titulo": "PF prende no Porto do Rio foragido que dirigia caminhão de contêiner",
+     "local": "Rio de Janeiro (RJ)",
+     "categoria": "Operação policial",
+     "fonte": "Notícia e Fatos (nota da PF)",
+     "url": "https://noticiaefatos.com.br/pf-prende-foragido-da-justica-no-porto-do-rio-de-janeiro/",
+     "ocorrencia_id": "OC-2716"
+    },
+    {
+     "data": "2026-12-29",
+     "titulo": "BPFRON e PF acham 109,1 kg de maconha após travessia de embarcação do Paraguai no rio Paraná",
+     "local": "Foz do Iguaçu (PR)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "CATVE",
+     "url": "https://catve.com/noticia/9/491466/mais-de-109-kg-de-maconha-sao-apreendidos-as-margens-do-rio-parana-em-foz-do-iguacu",
+     "ocorrencia_id": "OC-2715"
+    },
     {
      "data": "2026-12-28",
      "titulo": "Base Candiru acha 12,6 kg de skunk e oxi escondidos em caixa de som e aspirador de pó em embarcação em Óbidos",
@@ -24,8 +43,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 1,
-    "kg": 12.6
+    "ocorrencias": 3,
+    "kg": 121.7
    }
   },
   {
