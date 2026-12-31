@@ -1,19 +1,38 @@
 {
- "atualizado_em": "2026-12-30",
+ "atualizado_em": "2026-12-31",
  "resumos": [
   {
    "edicao": 13,
    "id": "2026-12-28",
    "inicio": "2026-12-28",
    "fim": "2027-01-03",
-   "publicado_em": "2026-12-30",
-   "titulo": "Rio Paraná tem 109,1 kg de maconha após travessia do Paraguai e Base Candiru acha drogas em caixa de som em Óbidos",
+   "publicado_em": "2026-12-31",
+   "titulo": "Mais de uma tonelada de cocaína em prensa hidráulica no complexo portuário de Itajaí e Navegantes marca a semana",
    "destaques": [
-    "Em Foz do Iguaçu (PR), BPFRON e PF avistaram embarcação vinda do Paraguai atracando na margem brasileira do rio Paraná e acharam seis fardos com 109,1 kg de maconha tipo capulho; ninguém foi preso.",
-    "Em Óbidos (PA), a Base Candiru achou 12,6 kg de material semelhante a skunk e oxi escondidos em uma caixa de som e em um aspirador de pó no setor de cargas de uma embarcação, quarta apreensão da base em dezembro.",
+    "No complexo portuário de Itajaí e Navegantes (SC), a Receita Federal achou 1.155,6 kg de cocaína escondidos em prensa hidráulica de quase 20 toneladas que seguiria para Bremerhaven, na Alemanha, a maior apreensão do órgão no complexo.",
+    "Em Foz do Iguaçu (PR), BPFRON e PF acharam 109,1 kg de maconha tipo capulho após embarcação vinda do Paraguai atracar na margem brasileira do rio Paraná.",
+    "No Amazonas e no Pará, as bases fluviais seguiram com apreensões em barcos: cerca de 6 kg de pasta-base de cocaína em Jutaí (Base Arpão 1) e 12,6 kg de skunk e oxi em caixa de som e aspirador de pó em Óbidos (Base Candiru).",
     "No Porto do Rio de Janeiro, o NEPOM/RJ da PF prendeu foragido desde 2019 por falsificação de documentos quando dirigia caminhão de contêiner dentro da área portuária."
    ],
    "noticias": [
+    {
+     "data": "2026-12-30",
+     "titulo": "Receita Federal acha 1.155,6 kg de cocaína em prensa hidráulica com destino à Alemanha, maior apreensão do órgão no complexo portuário de Itajaí e Navegantes",
+     "local": "Itajaí (SC)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "ND+",
+     "url": "https://ndmais.com.br/seguranca/receita-federal-descobre-mais-de-uma-tonelada-de-cocaina-escondida-entre-aco-vidro-e-chumbo-que-seria-enviada-para-a-europa-em-sc/",
+     "ocorrencia_id": "OC-2718"
+    },
+    {
+     "data": "2026-12-29",
+     "titulo": "Base Arpão 1 acha cerca de 6 kg de pasta-base de cocaína em compartimento de barco de Tabatinga para Manaus no porto de Jutaí",
+     "local": "Jutaí (AM)",
+     "categoria": "Apreensão de drogas",
+     "fonte": "Banzeiro News",
+     "url": "https://banzeironews.com/base-arpao-1-forcas-de-seguranca-apreendem-cerca-de-seis-quilos-de-drogas-em-jutai/",
+     "ocorrencia_id": "OC-2717"
+    },
     {
      "data": "2026-12-29",
      "titulo": "PF prende no Porto do Rio foragido que dirigia caminhão de contêiner",
@@ -43,8 +62,8 @@
     }
    ],
    "numeros": {
-    "ocorrencias": 3,
-    "kg": 121.7
+    "ocorrencias": 5,
+    "kg": 1283.3
    }
   },
   {

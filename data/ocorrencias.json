@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-30",
- "total": 145,
+ "atualizado_em": "2026-12-31",
+ "total": 147,
  "rows": [
   {
    "id": "OC-2401",
@@ -2900,6 +2900,46 @@
    "local_aproximado": false,
    "fonte": "Notícia e Fatos (nota da PF)",
    "url": "https://noticiaefatos.com.br/pf-prende-foragido-da-justica-no-porto-do-rio-de-janeiro/",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2717",
+   "ano": 2026,
+   "data": "2026-12-29",
+   "local": "Porto de Jutaí, embarcação F/B M. Monteiro (Base Arpão 1)",
+   "uf": "AM",
+   "regiao": "Norte",
+   "polo": "Médio Solimões · Jutaí",
+   "x": 182.2,
+   "y": 207.3,
+   "lat": -2.75,
+   "lon": -66.77,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Cão policial indicou cinco tabletes de pasta-base de cocaína, cerca de 6 kg, escondidos em compartimento de barco que saiu de Tabatinga rumo a Manaus.",
+   "kg": 6,
+   "local_aproximado": false,
+   "fonte": "Banzeiro News",
+   "url": "https://banzeironews.com/base-arpao-1-forcas-de-seguranca-apreendem-cerca-de-seis-quilos-de-drogas-em-jutai/",
+   "ambito": "Porto ou terminal"
+  },
+  {
+   "id": "OC-2718",
+   "ano": 2026,
+   "data": "2026-12-30",
+   "local": "Terminal privado do complexo portuário de Itajaí e Navegantes",
+   "uf": "SC",
+   "regiao": "Sul",
+   "polo": "Itajaí / Navegantes",
+   "x": 632.9,
+   "y": 825.5,
+   "lat": -26.9,
+   "lon": -48.65,
+   "categoria": "Apreensão de drogas",
+   "resumo": "Receita Federal achou 1.155,6 kg de cocaína escondidos em prensa hidráulica de quase 20 toneladas com destino a Bremerhaven, na Alemanha. Maior apreensão da Receita no complexo.",
+   "kg": 1155.6,
+   "local_aproximado": false,
+   "fonte": "ND+",
+   "url": "https://ndmais.com.br/seguranca/receita-federal-descobre-mais-de-uma-tonelada-de-cocaina-escondida-entre-aco-vidro-e-chumbo-que-seria-enviada-para-a-europa-em-sc/",
    "ambito": "Porto ou terminal"
   }
  ]
